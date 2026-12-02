@@ -1,239 +1,232 @@
 {
-  "updated_at": "2026-12-02 20:00 台灣時間",
+  "updated_at": "2026-12-03 07:48 台灣時間",
   "sections": {
     "invest": [
       {
-        "title": "國泰金接棒先行者聯盟主席　談離岸風電融資聚焦風險管理",
-        "summary": "（中央社記者呂晏慈台北2日電）第一金今天舉辦永續金融先行者聯盟第4屆成果發表記者會，正式交棒給第5屆輪值主席國泰金。針對離岸風電融資風險，國泰金總經理李長庚表示，重點是累積風險管理能力並強化資本，透過集體學習，產業才有機會在台灣落地。",
-        "url": "https://www.cna.com.tw/news/afe/202612020273.aspx",
-        "published": "2026-12-02",
+        "title": "AI概念股走跌　美股收盤漲跌互見",
+        "summary": "（中央社紐約2日綜合外電報導）輝達（Nvidia）及其他人工智慧（AI）概念股走跌，醫療保健類股則在安進（Amgen）帶動下上漲，美股主要指數今天收盤互有漲跌。",
+        "url": "https://www.cna.com.tw/news/afe/202612030015.aspx",
+        "published": "2026-12-03",
+        "source": "中央社・產經證券",
+        "explanation": "美股2日收盤呈現漲跌互見格局。根據中央社綜合外電報導，輝達以及其他人工智慧概念股走跌，成為市場偏弱的一環；不過醫療保健類股在安進帶動下上漲，對部分指數與整體盤勢提供支撐。由於摘要未列出道瓊、標普500與那斯達克指數的具體收盤點位與漲跌幅，因此目前只能確認主要指數表現分歧，不能進一步判定哪一類指數漲幅或跌幅最大。\n\n從產業結構來看，AI概念股通常涵蓋晶片設計、伺服器、資料中心設備、雲端運算與軟體服務等公司。輝達因在AI運算晶片市場具高度代表性，股價波動往往會影響市場對科技股、半導體族群與AI投資題材的情緒。當這類高成長、評價相對敏感的股票回檔時，資金有時可能轉往較具防禦性的產業，例如醫療保健、民生消費或公用事業；但這只是一般市場運作上的可能情況，並非本次報導已確認的資金流向。\n\n醫療保健類股走強，則與安進的表現有關。安進是美國大型生技製藥公司，市場通常會關注其藥品銷售、研發進度、財測、併購整合與政策環境等因素。不過，這則摘要沒有說明安進上漲的直接原因，也未提供AI族群下跌是否與財報、估值、利率預期或個別消息有關。後續若要判讀盤勢延續性，仍需觀察美國利率與通膨數據、企業財報，以及科技與醫療類股的成交與輪動情況。",
+        "explanation_date": "2026-12-03"
+      },
+      {
+        "title": "中東地緣政治風險未歇　國際油價震盪收高",
+        "summary": "（中央社紐約2日綜合外電報導）交易員仔細研判好壞參雜的美國石油供應報告，同時評估中東地區持續存在的地緣政治風險，國際油價今天震盪收高。",
+        "url": "https://www.cna.com.tw/news/afe/202612030014.aspx",
+        "published": "2026-12-03",
         "source": "中央社・產經證券"
       },
       {
-        "title": "美元強勢　新台幣貶4.8分收32.991元",
-        "summary": "（中央社記者趙敏雅台北2日電）市場對美國聯準會（Fed）12月升息預期升溫，美元指數衝破104.7，創近21個月高點，非美貨幣普遍承壓。新台幣今天午後再度貶破33元整數大關，在央行調節下，終場守住32元字頭價位，收在32.991元，貶值4.8分，台北及元太外匯市場總成交金額收斂至27.76億美元。",
-        "url": "https://www.cna.com.tw/news/afe/202612020271.aspx",
-        "published": "2026-12-02",
-        "source": "中央社・產經證券"
-      },
-      {
-        "title": "富邦人壽前9月台股投報率逾53%　韓蔚廷樂觀看待明年營運",
-        "summary": "（中央社記者蘇思云台北2日電）富邦金總經理韓蔚廷今天表示，觀察AI產業營運面仍相當正向，若無其他重大不利變數，看待明年營運較為樂觀，股利政策也未改變。富邦人壽今天也揭露今年前9月台股投資報酬率達53.56%，雖然近期台股修正較多，目前帳上未實現利益仍為正數。",
-        "url": "https://www.cna.com.tw/news/afe/202612020268.aspx",
-        "published": "2026-12-02",
-        "source": "中央社・產經證券"
-      },
-      {
-        "title": "台灣機車11月掛牌雙減　業者：選舉和股市波動影響",
-        "summary": "（中央社記者鍾榮峰台北2日電）業者今天統計，11月台灣機車掛牌數5萬659輛，較10月6萬130輛減少15.7%，較2025年同期約5.43萬輛下滑6.7%，業者分析，11月整體機車市場受選舉與股市波動等大環境因素影響，買氣短期觀望，累計今年前11月掛牌數67萬5402輛，較2025年同期約64.48萬輛成長4.7%。",
-        "url": "https://www.cna.com.tw/news/afe/202612020242.aspx",
-        "published": "2026-12-02",
-        "source": "中央社・產經證券"
-      },
-      {
-        "title": "信邦11月營收連8個月創高　提前改寫全年紀錄",
-        "summary": "（中央社記者曾仁凱台北2日電）連接器線大廠信邦今天公布11月營收新台幣34.52億元，年增35.34%，比10月成長1.86%，已連續8個月創歷史新高。",
-        "url": "https://www.cna.com.tw/news/afe/202612020241.aspx",
-        "published": "2026-12-02",
-        "source": "中央社・產經證券"
-      },
-      {
-        "title": "澳紐商會關切供應鏈韌性與能源轉型　國發會：關鍵礦物列戰略產業",
-        "summary": "（中央社記者梁家柔台北2日電）澳紐商會今天發布2026年度白皮書，關切國家安全與供應鏈韌性、能源轉型及租稅制度等議題。國發會副主委詹方冠表示，政府已把攸關國家安全的無人機、衛星列為未來發展的重點產業，近期更把「關鍵礦物」納入13項戰略產業，未來也會持續強化與紐西蘭在地熱能源上的合作。",
-        "url": "https://www.cna.com.tw/news/afe/202612020240.aspx",
-        "published": "2026-12-02",
-        "source": "中央社・產經證券"
-      },
-      {
-        "title": "西門町新世界大樓重啟標售　明年1/29開標",
-        "summary": "（中央社記者何秀玲台北2日電）捷運西門站6號出口旁的西門町新世界大樓，因原承租大樓1至5樓的瑞典快時尚品牌H&M西門旗艦店租約期滿，已於11月19日結束營業。商仲戴德梁行今天宣布，全棟將採公開標售，預計明年1月29日開標。",
-        "url": "https://www.cna.com.tw/news/afe/202612020235.aspx",
-        "published": "2026-12-02",
-        "source": "中央社・產經證券"
-      },
-      {
-        "title": "機器人市場全球激戰　機械公會：朝高附加價值轉型",
-        "summary": "（中央社記者鍾榮峰台北2日電）美國301關稅調查近日出爐，台灣稅率估15%等同美FTA國，此外中國宣布嚴控機器人出口管制，市場關注對台灣機械產業影響。台灣機械工業同業公會理事長莊大立表示，若台灣稅率與對手國一樣，競爭起點也是相同，台灣機械業者持續轉型智慧機械、開發高附加價值產品，做出市場區隔。",
-        "url": "https://www.cna.com.tw/news/afe/202612020233.aspx",
-        "published": "2026-12-02",
-        "source": "中央社・產經證券"
-      },
-      {
-        "title": "耐特11月營收創歷史新高　半導體材料出貨旺",
-        "summary": "（中央社記者張建中新竹2日電）高性能複合材料廠耐特科技自結11月營收新台幣3.13億元，創歷史新高，月增24.27%、年增41.93%。耐特表示，半導體相關材料出貨增加，是推升11月營收攀高主要動能。",
-        "url": "https://www.cna.com.tw/news/afe/202612020231.aspx",
-        "published": "2026-12-02",
-        "source": "中央社・產經證券"
-      },
-      {
-        "title": "聚陽11月營收衝破30億元年增15.8%　全年營收拚成長",
-        "summary": "（中央社記者曾仁凱台北2日電）成衣大廠聚陽今天公布11月營收新台幣30.03億元，年增15.82%，也比10月成長22.6%，衝出今年單月營收第3高。",
-        "url": "https://www.cna.com.tw/news/afe/202612020221.aspx",
-        "published": "2026-12-02",
-        "source": "中央社・產經證券"
-      },
-      {
-        "title": "Google駁斥出售TPU導致落後說　強調持續投入AI研發",
-        "summary": "（中央社紐約1日綜合外電報導）科技巨擘Alphabet旗下Google的人工智慧（AI）基礎建設主管今天駁斥外界說法，否認公司決定將自家AI晶片售予外部客戶，而非保留供自家AI研發使用，導致Google在競賽中落後對手。",
-        "url": "https://www.cna.com.tw/news/aopl/202612020214.aspx",
-        "published": "2026-12-02",
-        "source": "中央社・產經證券"
-      },
-      {
-        "title": "新台幣貶4.8分　收32.991元",
-        "summary": "（中央社台北2日電）台北外匯市場新台幣兌美元今天收盤收32.991元，貶4.8分，成交金額18.8億美元。",
-        "url": "https://www.cna.com.tw/news/afe/202612020211.aspx",
-        "published": "2026-12-02",
-        "source": "中央社・產經證券"
-      },
-      {
-        "title": "談黃仁勳事件影響　龔明鑫：AI是再一次產業革命不會泡沫化",
-        "summary": "（中央社記者鍾榮峰台北2日電）復任輝達執行長的黃仁勳在美國國會接受長達12小時閉門詢問，市場關注人工智慧（AI）產業發展前景，經濟部長龔明鑫下午表示，AI產業不會泡沫化，AI技術發展是再一次的產業革命，「大家不用擔心」，他引述數據指出，目前台灣AI滲透率大約38%，目標2028年AI普及率超過50%。",
-        "url": "https://www.cna.com.tw/news/afe/202612020207.aspx",
-        "published": "2026-12-02",
-        "source": "中央社・產經證券"
-      },
-      {
-        "title": "蘇慧倫不買ETF！女神理財心法曝光　談投資詐騙自嘲：我是俗辣 - NOWnews今日新聞",
-        "summary": "蘇慧倫不買ETF！女神理財心法曝光　談投資詐騙自嘲：我是俗辣    NOWnews今日新聞",
-        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1uRzdlYnl3cUFmbmVlSy04SG9zYm1lU0lLTGNFWlFrVEt5RzB4YmRrUWhDOV8yMXR3RGNCZjBLMlJXb0t1dFdxZ1ZsdFjSAVJBVV95cUxORTR3X250dE1Ybi1wTW5KcW5TZmdqVXV2emZGRGVFbXRZZ3ZVdmdkMXNERmxjZXpDczlPSEhzcGZJd3N4M3NQTHJ5SHhIUFFUNjR3?oc=5",
+        "title": "12月ETF配息秀19檔上陣- 投資理財- 工商時報 - 中時新聞網",
+        "summary": "12月ETF配息秀19檔上陣- 投資理財- 工商時報    中時新聞網",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZY0t2RHd3LWpVUkFKYS1FN2F1blJSWE5KN085ZFpZdXlwOUgwb05TUDgwZC1NaXpQTy16U2cta21IMG1DWFhPSG55bUlRa3lmZzR5d0VsQzh1VW13d2lkWFdKZ1hEZ3VlMnFr?oc=5",
         "published": "2026-12-02",
         "source": "Google 新聞"
       },
       {
-        "title": "兆豐投顧估明年上市櫃企業獲利上看10兆　助攻台股5萬點行情",
-        "summary": "（中央社記者曾仁凱台北2日電）兆豐證券今天舉行2027年投資論壇，兆豐投顧董事長留政鈺表示，AI發展的大趨勢沒有改變，從上游最源頭的台積電CoWoS先進封裝產能，2027年的訂單都已定案，估計台股企業明年獲利有機會上看新台幣10兆元，可望支撐指數朝5萬點邁進。",
-        "url": "https://www.cna.com.tw/news/afe/202612020201.aspx",
+        "title": "大盤回神正2、主動ETF強彈- 投資理財- 工商時報 - 中時新聞網",
+        "summary": "大盤回神正2、主動ETF強彈- 投資理財- 工商時報    中時新聞網",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE14ZmFfQmEyaHJXUVVqLWFCX2pkU2RfVlM1YnV1endvUERrdzVPWlAwYVlhbzFZYWE0OGtvWjZ6OGhfYzFhS2FESnE1a3RoVmZLbzJsdXNLOWF4cmk4ZVA1SjAxZ3dBbEgyUnRV?oc=5",
+        "published": "2026-12-02",
+        "source": "Google 新聞"
+      },
+      {
+        "title": "通膨就業數據支撐　歐股收高",
+        "summary": "（中央社倫敦2日綜合外電報導）受到歐洲地區經濟數據支撐，瑞士11月年通膨率降至1.4%，西班牙失業率同期下降0.17%，歐元區10月失業率則為6.6%，歐洲股市今天收高。",
+        "url": "https://www.cna.com.tw/news/afe/202612030006.aspx",
+        "published": "2026-12-03",
+        "source": "中央社・產經證券"
+      },
+      {
+        "title": "股神巴菲特辭世　詹姆斯慟別亦師亦友忘年之交",
+        "summary": "（中央社費城2日綜合外電報導）美國「股神」巴菲特昨天辭世，享壽96歲。美國職籃NBA費城76人球星詹姆斯表示，巴菲特「多年來一直是我的摯友」。他憶及與巴菲特共度許多時光，並且多次通話。",
+        "url": "https://www.cna.com.tw/news/aopl/202612030005.aspx",
+        "published": "2026-12-03",
+        "source": "中央社・產經證券"
+      },
+      {
+        "title": "黃仁勳造訪國會山莊後　突現身輝達華府GTC大會",
+        "summary": "（中央社華盛頓2日綜合外電報導）美國財經媒體CNBC報導，輝達（Nvidia）執行長黃仁勳今天稍早造訪國會山莊（Capitol Hill）後，意外現身輝達在華府舉行的GTC大會。",
+        "url": "https://www.cna.com.tw/news/aopl/202612030002.aspx",
+        "published": "2026-12-03",
+        "source": "中央社・產經證券"
+      },
+      {
+        "title": "AI股反彈乏力　美股標普500、那指開低",
+        "summary": "（中央社紐約2日綜合外電報導）美股標普500指數與那斯達克指數今天開低，主因人工智慧（AI）類股近期的反彈漲勢顯露疲態，投資人也在觀望聯邦準備理事會（Fed）下週會議的利率決策。",
+        "url": "https://www.cna.com.tw/news/afe/202612020340.aspx",
         "published": "2026-12-02",
         "source": "中央社・產經證券"
       },
       {
-        "title": "AI加速駭客漏洞攻擊　資安專家示警網頁易成入侵破口",
-        "summary": "（中央社記者趙敏雅台北2日電）駭客利用人工智慧（AI）工具加速挖掘漏洞，亞太資安威脅情資研究團隊TeamT5杜浦數位安全示警，「AI在打網頁非常有效」，尤其公司較少投入資源防護的活動網頁，已成為攻擊目標，駭客一旦入侵，若公司網路配置不當，恐進一步存取內部核心資料庫。",
-        "url": "https://www.cna.com.tw/news/afe/202612020200.aspx",
+        "title": "今彩539第115291期　頭獎2注中獎",
+        "summary": "（中央社台北2日電）今彩539第115291期開獎，中獎號碼17、19、39、38、30；派彩結果，頭獎2注中獎，每注獎金新台幣800萬元。",
+        "url": "https://www.cna.com.tw/news/ahel/202612020331.aspx",
         "published": "2026-12-02",
         "source": "中央社・產經證券"
       },
       {
-        "title": "科技類股反彈回升　美國股市收高",
-        "summary": "（中央社紐約1日綜合外電報導）華爾街股市4大指數今天收盤全部上漲，這主要受益於晶片巨擘輝達（NVIDIA）等科技類股的股價回升，加上美國製造業數據表現亮眼也支撐股市走揚。",
-        "url": "https://www.cna.com.tw/news/afe/202612020012.aspx",
+        "title": "茂林：美系客戶調價影響大　衝刺穿戴及消費產品",
+        "summary": "（中央社記者潘智義台北2日電）面板導光板廠茂林-KY董事長李滿祥表示，近年幾乎都著墨非顯示器部分，傳統顯示器應用只占營收1%，美系客戶價格調整，影響非常大，只能積極和客戶協商。",
+        "url": "https://www.cna.com.tw/news/afe/202612020327.aspx",
         "published": "2026-12-02",
-        "source": "中央社・產經證券",
-        "explanation": "美國股市1日全面收高，華爾街四大指數都以上漲作收。根據中央社綜合外電報導，這波漲勢主要由科技類股帶動，其中晶片大廠輝達等個股股價回升，改善市場先前對科技股走勢的保留態度；另外，美國製造業數據表現亮眼，也為整體市場增添支撐。這項消息顯示，投資人當天對企業成長與經濟動能的信心有所回溫。\n\n科技股之所以常能牽動美股大盤，原因在於大型科技與半導體公司市值高、權重重，股價變動往往會直接影響主要指數表現。以輝達為例，市場通常會關注其在人工智慧運算、資料中心與高階晶片需求上的發展。當這類龍頭股反彈，資金情緒可能由觀望轉向承擔較高風險，並帶動相關軟體、雲端服務、設備與供應鏈族群走強。不過，單日股價回升並不等同於產業趨勢已完全確立，仍需持續觀察企業財報、訂單與需求變化。\n\n製造業數據則是判讀美國經濟的重要指標之一。製造活動若較市場預期強勁，通常意味企業生產、採購或訂單狀況可能改善，有助於降低經濟快速降溫的疑慮；但另一方面，經濟數據偏強也可能影響市場對利率政策的預期。原始報導並未提供四大指數的具體漲幅、製造業數據內容，以及市場對聯準會政策的後續解讀，因此這些仍有待進一步確認。整體而言，當日美股上漲反映科技股與經濟數據帶來的正面情緒，但後續仍須留意通膨、利率與企業獲利表現。",
-        "explanation_date": "2026-12-02"
+        "source": "中央社・產經證券"
+      },
+      {
+        "title": "國銀新南向授信前10月大增6273億元　澳洲越南成主力",
+        "summary": "（中央社記者蘇思云台北2日電）金管會統計顯示，截至今年10月底，本國銀行對新南向國家授信餘額達新台幣2兆6267億元，月增1178億元，前10月累計增加6273億元，已達原目標值800億元的7.84倍，全年增額有望創史上新高紀錄；觀察地區別，澳洲增1972億元居最大成長市場，越南增1482億元居次。",
+        "url": "https://www.cna.com.tw/news/afe/202612020322.aspx",
+        "published": "2026-12-02",
+        "source": "中央社・產經證券"
+      },
+      {
+        "title": "生策會提10年醫療科技白皮書　整合疾病照護產業進軍海外",
+        "summary": "（中央社記者何秀玲台北2日電）生策會發布醫療科技未來10年策略白皮書，提出以疾病需求整合產業等5大策略，規劃2027至2036年分3階段推動，盼串聯醫療機構與科技企業，讓台灣從醫療科技產品供應者，轉為提供完整疾病照護方案的國際合作夥伴。",
+        "url": "https://www.cna.com.tw/news/afe/202612020318.aspx",
+        "published": "2026-12-02",
+        "source": "中央社・產經證券"
+      },
+      {
+        "title": "今彩539第115291期開獎",
+        "summary": "（中央社台北2日電）今彩539第115291期開獎，中獎號碼17、19、39、38、30。3星彩中獎號碼454，4星彩中獎號碼7482。",
+        "url": "https://www.cna.com.tw/news/ahel/202612020317.aspx",
+        "published": "2026-12-02",
+        "source": "中央社・產經證券"
+      },
+      {
+        "title": "學名藥協會提修法建議　盼提高國產藥用量",
+        "summary": "（中央社記者何秀玲台北2日電）中華民國學名藥協會表示，台灣製藥產業長期面臨價量失衡，不僅使藥廠缺乏持續研發與投產誘因，也增加藥品供應韌性風險，因此提出多項修法建議，主張完善國產新藥的鼓勵誘因，並推動國產學名藥合理藥價及提高使用量，讓研發投入與供應穩定獲得制度支持。",
+        "url": "https://www.cna.com.tw/news/afe/202612020314.aspx",
+        "published": "2026-12-02",
+        "source": "中央社・產經證券"
+      },
+      {
+        "title": "全台最大地熱案場　將捷四磺子坪2期電廠獲籌設許可",
+        "summary": "（中央社記者梁家柔台北2日電）將捷集團今天宣布，子公司結元能源規劃裝置容量19.8MW的四磺子坪2期地熱電廠，歷時近5年深耕，在11月12日正式取得能源署目前立案最大裝置容量地熱電業籌設許可，成為台灣最大立案地熱案場。",
+        "url": "https://www.cna.com.tw/news/afe/202612020312.aspx",
+        "published": "2026-12-02",
+        "source": "中央社・產經證券"
+      },
+      {
+        "title": "外資終止連2買轉賣　減碼金融股買進ETF",
+        "summary": "（中央社記者何秀玲台北2日電）台股今天下跌288.03點，收41252.01點，成交值新台幣9919.32億元。三大法人合計賣超10.6億元，外資終止連2買轉為賣超2.67億元，賣超張數前3名均為金融股，以第一金最多；買超以主動統一台股增長（00981A）居冠。",
+        "url": "https://www.cna.com.tw/news/afe/202612020311.aspx",
+        "published": "2026-12-02",
+        "source": "中央社・產經證券"
       }
     ],
     "world": [
       {
-        "title": "美民主黨議員米克斯：黃仁勳承認部分輝達晶片被轉運至中國",
-        "summary": "（中央社華盛頓2日綜合外電報導）美國聯邦眾議院外交事務委員會民主黨首席議員米克斯表示，輝達（Nvidia）執行長黃仁勳承認，有部分輝達晶片被轉運至中國。",
-        "url": "https://www.cna.com.tw/news/aopl/202612020266.aspx",
+        "title": "川普：俄羅斯將出席G20峰會　普丁是否前來尚不清楚",
+        "summary": "（中央社華盛頓2日綜合外電報導）美國總統川普今天表示，俄羅斯將派代表出席14至15日在他位於美國邁阿密的多羅（Doral）俱樂部召開的20國集團（G20）領袖峰會，但俄國總統普丁是否親自與會仍不清楚。",
+        "url": "https://www.cna.com.tw/news/aopl/202612030016.aspx",
+        "published": "2026-12-03",
+        "source": "中央社・國際焦點"
+      },
+      {
+        "title": "川普籲國會通過1.5兆美元國防預算　點名中國軍費創新高",
+        "summary": "（中央社華盛頓2日綜合外電報導）美國總統川普今天敦促國會通過規模達1.5兆美元的國防預算案，理由是中國軍事支出增加。他宣稱，中國軍費已超過4兆美元，創下歷史新高。",
+        "url": "https://www.cna.com.tw/news/aopl/202612030013.aspx",
+        "published": "2026-12-03",
+        "source": "中央社・國際焦點"
+      },
+      {
+        "title": "美參院通過新法強制公布更多艾普斯坦檔案　待川普簽署",
+        "summary": "（中央社華盛頓2日綜合外電報導）美國聯邦參議院今天一致通過1項法案，強制美國政府將更多有關已故性罪犯金融家艾普斯坦（Jeffrey Epstein）的檔案公開；接下來將看美國總統川普是否簽署。",
+        "url": "https://www.cna.com.tw/news/aopl/202612030012.aspx",
+        "published": "2026-12-03",
+        "source": "中央社・國際焦點"
+      },
+      {
+        "title": "Netflix等公司電影拿大衛像下體開玩笑　義大利重罰",
+        "summary": "（中央社羅馬2日綜合外電報導）義大利佛羅倫斯法院裁定，Netflix、Eagle Pictures及Panorama Films公司因2019年一部電影拿米開朗基羅的大衛像開玩笑，須向義大利文化部支付總計42萬歐元（約新台幣1500萬元）賠償金。",
+        "url": "https://www.cna.com.tw/news/aopl/202612030011.aspx",
+        "published": "2026-12-03",
+        "source": "中央社・國際焦點"
+      },
+      {
+        "title": "台積電動土典禮　美媒：川普與黃仁勳擬同台亮相",
+        "summary": "（中央社華盛頓2日綜合外電報導）美國媒體MS NOW報導，一位匿名知情人士透露，美國總統川普與輝達（Nvidia）執行長黃仁勳考慮於4日（週五）同台亮相。",
+        "url": "https://www.cna.com.tw/news/aopl/202612030010.aspx",
+        "published": "2026-12-03",
+        "source": "中央社・國際焦點"
+      },
+      {
+        "title": "韓聯社：金正恩結束訪中行程　似搭專用列車返國",
+        "summary": "（中央社首爾3日綜合外電報導）韓聯社報導，知情人士今天表示，北韓領導人金正恩已結束對中國的首次國是訪問，似乎已搭乘專用列車啟程返國。",
+        "url": "https://www.cna.com.tw/news/aopl/202612030008.aspx",
+        "published": "2026-12-03",
+        "source": "中央社・國際焦點"
+      },
+      {
+        "title": "輝達晶片轉運中國疑雲　美商務部長同意12/17赴參院作證",
+        "summary": "（中央社華盛頓2日綜合外電報導）美國聯邦參議院銀行委員會今天表示，商務部長盧特尼克已同意於12月17日宣誓作證。他將面臨質問，內容涉及他本人及商務部在監督輝達晶片出口，以及晶片可能轉運至中國一事上所扮演的角色。",
+        "url": "https://www.cna.com.tw/news/aopl/202612030007.aspx",
+        "published": "2026-12-03",
+        "source": "中央社・國際焦點"
+      },
+      {
+        "title": "股神巴菲特辭世　詹姆斯慟別亦師亦友忘年之交",
+        "summary": "（中央社費城2日綜合外電報導）美國「股神」巴菲特昨天辭世，享壽96歲。美國職籃NBA費城76人球星詹姆斯表示，巴菲特「多年來一直是我的摯友」。他憶及與巴菲特共度許多時光，並且多次通話。",
+        "url": "https://www.cna.com.tw/news/aopl/202612030005.aspx",
+        "published": "2026-12-03",
+        "source": "中央社・國際焦點"
+      },
+      {
+        "title": "黃仁勳造訪國會山莊後　突現身輝達華府GTC大會[影]",
+        "summary": "（中央社華盛頓2日綜合外電報導）美國財經媒體CNBC報導，輝達（Nvidia）執行長黃仁勳今天稍早造訪國會山莊（Capitol Hill）後，意外現身輝達在華府舉行的GTC大會。",
+        "url": "https://www.cna.com.tw/news/aopl/202612030002.aspx",
+        "published": "2026-12-03",
+        "source": "中央社・國際焦點"
+      },
+      {
+        "title": "楊蘭蘭雪梨車禍審訊 承認酒駕嚴重傷人",
+        "summary": "（中央社台北2日電）中國20餘歲女子楊蘭蘭去年7月在澳洲雪梨駕駛勞斯萊斯發生車禍，導致對方重傷，楊的身分及財富引起輿論關注。綜合外媒報導，楊蘭蘭承認酒後危險駕駛並造成他人嚴重身體傷害，法院將於明年1月宣判。",
+        "url": "https://www.cna.com.tw/news/aopl/202612020343.aspx",
         "published": "2026-12-02",
         "source": "中央社・國際焦點"
       },
       {
-        "title": "金正恩訪北京會習近平　稱發展兩國關係是北韓首要戰略任務",
-        "summary": "（中央社北京2日綜合外電報導）北韓官媒報導，正在北京進行歷史性國是訪問的北韓領導人金正恩告訴中國國家主席習近平，發展兩國關係是北韓的「首要戰略任務」。",
-        "url": "https://www.cna.com.tw/news/acn/202612020264.aspx",
+        "title": "中國留學生東京推人落軌亡案新聞影片　中國社群平台下架",
+        "summary": "（中央社台北2日電）日本東京JR馬喰町站日前發生女大學生遭中國籍男留學生推落月台身亡事件，據X平台帳號「李老師不是你老師」貼文指出，中國多家官媒報導的影片遭微信下架。",
+        "url": "https://www.cna.com.tw/news/acn/202612020342.aspx",
         "published": "2026-12-02",
         "source": "中央社・國際焦點"
       },
       {
-        "title": "專家推演台海危機4大情境　日本經濟恐遭連鎖衝擊",
-        "summary": "（中央社東京2日綜合外電報導）「日本經濟新聞」先前召開專家討論台海局勢，並模擬局勢若升溫，對於日本經濟造成不同程度的連鎖危機，包含網路攻擊、衝擊金融市場、航運受阻導致物價飆漲、半導體庫存耗盡。",
-        "url": "https://www.cna.com.tw/news/aopl/202612020245.aspx",
+        "title": "黃仁勳再赴美國會　傳與眾院情報委員會民主黨首席議員會面",
+        "summary": "（中央社華盛頓2日綜合外電報導）根據路透社記者目擊及知情人士透露，輝達（Nvidia）執行長黃仁勳今天上午再度現身國會山莊（Capitol Hill）。",
+        "url": "https://www.cna.com.tw/news/aopl/202612020339.aspx",
         "published": "2026-12-02",
         "source": "中央社・國際焦點"
       },
       {
-        "title": "布干維爾獨立受挫　巴布亞紐幾內亞國會不承認公投結果",
-        "summary": "（中央社雪梨2日綜合外電報導）巴布亞紐幾內亞國會今天拒絕承認布干維爾自治區獨立公投結果。當地居民在2019年不具法律約束力的公投中，以97.7%的票數贊成獨立，但公投結果須獲3/4議員支持才能獲得承認。",
-        "url": "https://www.cna.com.tw/news/aopl/202612020244.aspx",
+        "title": "美國會約談輝達法務長泰德　聚焦高階晶片管控",
+        "summary": "（中央社記者廖漢原華盛頓2日專電）輝達法務長泰德繼執行長黃仁勳之後，今天也出席美國國會閉門約談。輝達內部晶片輸出管控及與政府主管部門溝通等，預料是議員關注焦點。",
+        "url": "https://www.cna.com.tw/news/aopl/202612020334.aspx",
         "published": "2026-12-02",
         "source": "中央社・國際焦點"
       },
       {
-        "title": "馬來西亞吉蘭丹皮影戲　獲列人類非物質文化遺產",
-        "summary": "（中央社記者黃自強吉隆坡2日專電）馬來西亞旅遊、藝術及文化部今天宣布，吉蘭丹皮影戲（Wayang Kulit Kelantan）獲聯合國教育科學文化組織（UNESCO）列入「人類非物質文化遺產代表作名錄」，成為大馬自2008年以來第10項列入這份名錄的文化遺產。",
-        "url": "https://www.cna.com.tw/news/aopl/202612020239.aspx",
+        "title": "德國總統卸任前訪捷克　承諾續參與彈藥倡議挺烏克蘭",
+        "summary": "（中央社記者劉郁葶布拉格2日專電）德國總統史坦麥爾（Frank-Walter Steinmeier）1日訪問捷克，與捷克總統帕維爾（Petr Pavel）會談後表示，德國支持捷克主導的對烏克蘭彈藥倡議持續推動，並將繼續參與。",
+        "url": "https://www.cna.com.tw/news/aopl/202612020333.aspx",
         "published": "2026-12-02",
         "source": "中央社・國際焦點"
       },
       {
-        "title": "新加坡總理黃循財訪越南　兩國明年分掌東協APEC受矚",
-        "summary": "（中央社記者吳昇鴻新加坡2日專電）新加坡總理黃循財明天將訪問越南並出席工業園區活動。新加坡明年將接任東協輪值主席國，越南明年則將主辦APEC。在美方擬祭出新關稅措施之際，東協經濟體互動受到關注。新加坡副總理顏金勇先前呼籲東協深化整合，因應經濟民族主義。",
-        "url": "https://www.cna.com.tw/news/aopl/202612020223.aspx",
+        "title": "北約外長會議登場　盧比歐：俄烏戰爭外溢威脅升高",
+        "summary": "（中央社布魯塞爾2日綜合外電報導）美國國務卿盧比歐今天警告，俄烏戰爭外溢的風險已經升高。與此同時，北大西洋公約組織（NATO）成員國正討論如何因應境內來自俄羅斯的威脅。",
+        "url": "https://www.cna.com.tw/news/aopl/202612020332.aspx",
         "published": "2026-12-02",
         "source": "中央社・國際焦點"
       },
       {
-        "title": "Google駁斥出售TPU導致落後說　強調持續投入AI研發",
-        "summary": "（中央社紐約1日綜合外電報導）科技巨擘Alphabet旗下Google的人工智慧（AI）基礎建設主管今天駁斥外界說法，否認公司決定將自家AI晶片售予外部客戶，而非保留供自家AI研發使用，導致Google在競賽中落後對手。",
-        "url": "https://www.cna.com.tw/news/aopl/202612020214.aspx",
-        "published": "2026-12-02",
-        "source": "中央社・國際焦點"
-      },
-      {
-        "title": "美議員：川普要求輝達捐款蓋宴會廳　數月後准H200晶片銷中",
-        "summary": "（中央社華盛頓1日綜合外電報導）美國民主黨聯邦眾議員米克斯今天表示，輝達執行長黃仁勳赴國會約談時透露，川普曾親自要求輝達捐款興建白宮宴會廳；輝達捐出2500萬美元後，數月內就獲准對中出售H200晶片。",
-        "url": "https://www.cna.com.tw/news/aopl/202612020206.aspx",
-        "published": "2026-12-02",
-        "source": "中央社・國際焦點"
-      },
-      {
-        "title": "美航班11月大停飛　航空總署公布新細節",
-        "summary": "（中央社紐約1日綜合外電報導）美國聯邦航空總署（FAA）署長貝德福（Bryan Bedford）今天告訴國會議員，上個月全美航班停飛事件是電信線路故障加上新路由器安裝「不當」所致。",
-        "url": "https://www.cna.com.tw/news/aopl/202612020195.aspx",
-        "published": "2026-12-02",
-        "source": "中央社・國際焦點"
-      },
-      {
-        "title": "聖嬰乾旱重創斐濟　河川乾涸仍照常出口高檔瓶裝水",
-        "summary": "（中央社蘇瓦2日綜合外電報導）太平洋島國斐濟正遭逢嚴重乾旱肆虐，河川乾涸、村莊無水可喝，卻仍持續向海外出口高檔瓶裝水，引發外界尖銳質疑。",
-        "url": "https://www.cna.com.tw/news/aopl/202612020186.aspx",
-        "published": "2026-12-02",
-        "source": "中央社・國際焦點"
-      },
-      {
-        "title": "紐時：輝達先進晶片伺服器流向中企　3家公司皆與黃樂有關",
-        "summary": "（中央社華盛頓1日綜合外電報導）「紐約時報」報導，儘管美國設有出口限制，與黃仁勳婚外情對象黃樂有關聯的3家中國企業仍取得內含輝達（Nvidia）部分最先進人工智慧（AI）晶片的伺服器。",
-        "url": "https://www.cna.com.tw/news/aopl/202612020173.aspx",
-        "published": "2026-12-02",
-        "source": "中央社・國際焦點"
-      },
-      {
-        "title": "美議員對黃仁勳證詞失望　批國安立場可信度大打折扣",
-        "summary": "（中央社華盛頓1日綜合外電報導）復任輝達執行長的黃仁勳今天在國會山莊接受長達12小時閉門詢問，他表示不認為與他有過一段關係的中國籍女子黃樂是間諜，但對於潛在國家安全威脅的態度被一名議員形容為「刻意視而不見」。",
-        "url": "https://www.cna.com.tw/news/aopl/202612020170.aspx",
-        "published": "2026-12-02",
-        "source": "中央社・國際焦點"
-      },
-      {
-        "title": "能源成本飆漲衝擊財政　印尼盾兌美元再創歷史新低",
-        "summary": "（中央社雅加達2日綜合外電報導）受到能源成本飆升及外界對財政政策的憂慮衝擊經濟，儘管印尼央行極力護盤，印尼盾兌美元匯率今天仍再度刷新歷史新低紀錄。",
-        "url": "https://www.cna.com.tw/news/aopl/202612020164.aspx",
-        "published": "2026-12-02",
-        "source": "中央社・國際焦點"
-      },
-      {
-        "title": "美聯邦眾議院通過法案　強制公開更多艾普斯坦檔案",
-        "summary": "（中央社華盛頓1日綜合外電報導）美國聯邦眾議院今天通過法案，強制公開更多與已故性犯罪者艾普斯坦（Jeffrey Epstein）有關的檔案，讓持續困擾川普政府的爭議再起。",
-        "url": "https://www.cna.com.tw/news/aopl/202612020163.aspx",
-        "published": "2026-12-02",
-        "source": "中央社・國際焦點"
-      },
-      {
-        "title": "世銀下修菲律賓經濟成長預測至2.5% 2027年可望回升",
-        "summary": "（中央社記者林行健馬尼拉2日專電）受能源價格上升、公共投資計畫延宕及天候因素影響，世界銀行將菲律賓今年經濟成長預測下修至2.5%，但可望隨著通膨逐步緩和及基建投資回溫，於2027年、2028年分別回升至4.6%及5%。",
-        "url": "https://www.cna.com.tw/news/aopl/202612020161.aspx",
-        "published": "2026-12-02",
-        "source": "中央社・國際焦點"
-      },
-      {
-        "title": "3名早稻田學生疑買30瓶大麻被捕　含1名台灣人",
-        "summary": "（中央社東京2日綜合外電報導）日本東京警方今天宣布，早稻田大學3名大學生疑似共謀購買30瓶含有大麻成分的液體，已被依涉嫌觸犯「麻藥特例法」逮捕，其中一名犯嫌為來自台灣的21歲張姓學生。",
-        "url": "https://www.cna.com.tw/news/aopl/202612020157.aspx",
+        "title": "愛沙尼亞國防企業再遭攻擊未遂　檢方調查是否涉俄",
+        "summary": "（中央社記者游堯茹維爾紐斯2日專電）愛沙尼亞國防企業Threod Systems本週再度成為攻擊目標，所幸攻擊未遂。愛沙尼亞安全部門表示，俄羅斯情報機構長期鎖定向烏克蘭供應產品的國防企業，但目前尚無法確認這次事件是否與俄方有關。",
+        "url": "https://www.cna.com.tw/news/aopl/202612020326.aspx",
         "published": "2026-12-02",
         "source": "中央社・國際焦點"
       }
@@ -296,6 +289,48 @@
         "source": "中央通訊社"
       },
       {
+        "title": "凌晨2時16分花蓮縣近海規模3.9地震 4縣市有感最大震度2級 - UDN",
+        "summary": "凌晨2時16分花蓮縣近海規模3.9地震 4縣市有感最大震度2級    UDN",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9wcW1yR1hhNVpkNjlSa0M4N1M3UG9zSl91VVMwOWpuRTFnUmtMQW1ObDhxazl6VnAwbUt0U0RFejcyT1l3Q2xlU3FDSUE3ODJO0gFWQVVfeXFMUFpSRmdrNEZPcUdUdXRUcFBYXzB5ak5JOWtfdi1jSHVpTDZmR2M1RTBVNmxtcGJaVzdZQ2lqTEdVN09GQ1NMc0p0bV9QMDFNdmZ5cXU1blE?oc=5",
+        "published": "2026-12-02",
+        "source": "Google 新聞"
+      },
+      {
+        "title": "花蓮近海凌晨02:16發生規模3.9地震 最大震度2級 - 自由時報",
+        "summary": "花蓮近海凌晨02:16發生規模3.9地震 最大震度2級    自由時報",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1wYTJmY21WUzJDSElnNE0xeVhydTB2NFhRMGNNMDBXTWtnT3E0ZE0tMXRfeTBJODVxZ0lXOFVLQ18teTJDblNoZWhhdHJGXzBYaGJPQ0dNbC1qc3lQeG9iMi1ramLSAWpBVV95cUxNODF6c0UyaVJ2TXphV1YxSzc0VER3ZTVQalM4bjJob0ItUW9Wcy1KTkx3RERpLXVSQnllWlJSNDJMdV93US16REZGT1Vqc005YXhQaWpPT2lkajJnbHQwZ0JNOXp6ZktkOFh3?oc=5",
+        "published": "2026-12-02",
+        "source": "Google 新聞"
+      },
+      {
+        "title": "12月3日2時16分 規模 3.9 花蓮縣政府南方 7.2 公里 (位於花蓮縣近海) - 中央氣象署地震測報中心",
+        "summary": "12月3日2時16分 規模 3.9 花蓮縣政府南方 7.2 公里 (位於花蓮縣近海)    中央氣象署地震測報中心",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBZUVI4cTVueEwtQi1BVDJrbndlcF9kTDYzWWJ1NHNJMzBsNTRidW9ULUlCc25NNmxfczVSMG9rOGI2VEJvTEJXbndUMkdIS19maGFabG84eU5Ud1BmWE9CRWMwRnpYbUZHa3htMkZEc192Wmw4?oc=5",
+        "published": "2026-12-02",
+        "source": "Google 新聞"
+      },
+      {
+        "title": "凌晨2時16分花蓮近海規模3.9地震 - UDN",
+        "summary": "凌晨2時16分花蓮近海規模3.9地震    UDN",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1RTi1HdEFkbno3a3pSSG9NRTFzVUNoX0l4a0hIRjNDVzR2cTVYYTVybzhlVTdJT205ODRxRTZ4cjBvVUpmaVphaVo0ZFhoMnFP?oc=5",
+        "published": "2026-12-02",
+        "source": "Google 新聞"
+      },
+      {
+        "title": "雙泉魅力登國際舞台 花蓮太平洋溫泉季摘2027美國Vega數位獎銀獎 - 17news民生好報",
+        "summary": "雙泉魅力登國際舞台 花蓮太平洋溫泉季摘2027美國Vega數位獎銀獎    17news民生好報",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA1VXFvR1VPbXQxX2ItSm9mSTlvaTZ5RjRjdE56SUlPZWFHSU5EbUwyY2QtckhxVkJUZmY1cHlMVFBpOWdheFRfQktR?oc=5",
+        "published": "2026-12-02",
+        "source": "Google 新聞"
+      },
+      {
+        "title": "週末放電首選花蓮12/5國福園區健走 漫步美崙溪畔領好禮 抽大獎 - 17news民生好報",
+        "summary": "週末放電首選花蓮12/5國福園區健走 漫步美崙溪畔領好禮 抽大獎    17news民生好報",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9Ld3VmaWUwcHZSY2xfRkNGeUxValllMXJiM3RpWU5uZjdFQ29NeVpmQlliRDdHWkh5NUJ4SGt0WkRHRFZXeVNMeF93?oc=5",
+        "published": "2026-12-02",
+        "source": "Google 新聞"
+      },
+      {
         "title": "花蓮牛隻突竄馬路釀禍 騎士閃避不及撞傷 - 原住民族文化事業基金會",
         "summary": "花蓮牛隻突竄馬路釀禍 騎士閃避不及撞傷    原住民族文化事業基金會",
         "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE40eG5YcGlXRXpSQ194Z25vVzBRSXBrRF9QemxWaXFaWDR5ZXh2a29KdjFvZm0tQktJamktQjM2NG8wczZKNkE?oc=5",
@@ -303,56 +338,98 @@
         "source": "Google 新聞"
       },
       {
-        "title": "花蓮選務爭議再爆監票員換一批 沈伯洋鬆口週末將去花蓮 - Yahoo新聞",
-        "summary": "花蓮選務爭議再爆監票員換一批 沈伯洋鬆口週末將去花蓮    Yahoo新聞",
-        "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxNcVFQcXhlY3Q1NDhhZEk0RkhNTnE4a2RHV0taU0hEdU5pTHd3LUt1Ri1UWmZYTWFLZnE2SmRzdUNhck1ZdGZCSXkwSC1WZDVIQTNZbktBeGdSY0l5djhVbVBHUmVDbHhscWhCR2VXVFA0RVVLbG12SUtDSWJrYlpjZVVicFV0eDRlTjZVMkpsX2RuVDJSV0d0SXd0bjNLSjNFRHE0WFdkQTVvZ0FUMi1CZnVKUER4UkFjc2JBLXV2ZWNtVi1TSFFBajlqTk5Ua2hHc0Z2WEZTSFNIQkM3alY3ZG9BU1RjYkpJVlZZdXppREYtcUhvYjlrMjRaeVhjVW1lQ25jYl9VNE81aEluTXJ2Mm5aNm9UQ0lBV3I0OG9qck1xc3Zhb0JWQ2pFY1pQT2tpNHEwYTRjNnI0ekVXUnpiR3pEWnVDLTZKYzRfdUMzNDhnaTF4anl3dVhwRUZUenI5T2kxbWFmVFVPWjYwbGx1RTdNNFVrZw?oc=5",
-        "published": "2026-12-02",
-        "source": "Google 新聞"
-      },
-      {
-        "title": "花蓮宜昌國小資優班學生 打造海洋共融市集 - 國立教育廣播電台",
-        "summary": "花蓮宜昌國小資優班學生 打造海洋共融市集    國立教育廣播電台",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5KeUdsZmN3VE5CUTlrMjlUdWVNRkRLNi10TE9FWWk1YXNjOXpiaDBoUTF2d0lVbW82Mk80S2VfcWtkcXplRjF5cEVTbEY2WmE4LThhNG0zeXRoRk9yUzhlUGQxSlhyMjIwdElneHBpcjdxZw?oc=5",
-        "published": "2026-12-02",
-        "source": "Google 新聞"
-      },
-      {
-        "title": "花蓮加碼國旅補助經費將用盡 縣府：散客提前至12/14截止 - 公視新聞",
-        "summary": "花蓮加碼國旅補助經費將用盡 縣府：散客提前至12/14截止    公視新聞",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAyM3JiTEFmZFRoVzIzUnZxZDkydThiVl9RVHQyQVRQZDJINXdxRHpIQW5kMUJXMWU0WEMtVDBlQl9GUDlmQW01dlJETjNtcjA?oc=5",
-        "published": "2026-12-02",
-        "source": "Google 新聞"
-      },
-      {
-        "title": "張峻聲請「驗票」猛爆出疑雲！沈伯洋突揭行程「殺回花蓮」關鍵曝光 - Yahoo新聞",
-        "summary": "張峻聲請「驗票」猛爆出疑雲！沈伯洋突揭行程「殺回花蓮」關鍵曝光    Yahoo新聞",
-        "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxOT05vUzhObUw4SGJDOFpYRmQ4MVRBNjZYbHItRE96U3JQLU4wZ2NLbFlVOFZCQnp3d1dMem5hY1d0ZDlYZlJwSUJ4V2NFdTI5R2pGQmIxbmowTHpjSFpaRE1HU0tReGdtMUQ4eDNRQUI1YWRFM3ppVWxsOHl5NlBlTXpaUDF4SUY3cllTdXZ2WDJOclRkYkRTaVhEeHlxWkxLWVZISWhsOEJYQ05yTU5XTi14Z3V6ZmlkUjdoalNsYzBRTEN1bkREWkszeU9XVG1HNEwySm9PeEIzRng1OWxfX0dsZVdCYUJaa0V0dVE4WHc0TWR3a3Q5Q0h0aU9maUIxUGYzcklFQW14Q09aNlF4VTVtczJFS2RJV1Vha2N0WDRueDNKRTU4WW5FX3VwaFg0bktfZFJzRXVKaERzS3ZmM3NleU1CTWVESXZsWk9STkhKYkJ2?oc=5",
-        "published": "2026-12-02",
-        "source": "Google 新聞"
-      },
-      {
-        "title": "花蓮藍支持者老人多 青鳥甜品店揚言「贊助吃麻糬比賽、噎一個是一個」引發公憤 - 花蓮最速報",
-        "summary": "花蓮藍支持者老人多 青鳥甜品店揚言「贊助吃麻糬比賽、噎一個是一個」引發公憤    花蓮最速報",
-        "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPbVctakZidnZZT3RKMW4wSnZrOHFIT0Y4endwYXViNXFjTTY5QVc0VDJwdVdQc1JDN0xPMkxrZlM0bmRIV0ZXQ1ZLVktoZ0xQSmtrT0lyZi1jcWJrZWtpX0ZETHY3RVluYkRaeHN5cm4zX0hja2FXLVh4ckxXY2RBZnd5MDZNeVhwR1NaSFZSX2ZVNzNsemRncUo3R3ZJODFsZGdVbzRLWVRpRVhZSl8zZFpadzU4aGt3U0RzcWhESlhxMndnN1JQZEM3bVZOUERxWXR1UlZkZE92N0hDb2tJYjFMeXV0QlN2ZTJCQ09vcjhCUGJYN213dWZxeUNlRkVwUkFKZUtmd09DdFV0dzlXaHVoUQ?oc=5",
-        "published": "2026-12-02",
-        "source": "Google 新聞"
-      },
-      {
-        "title": "九合一選舉落幕！沈伯洋曝近日將赴花蓮與團隊討論地方辦公室運作 - 三立新聞",
-        "summary": "九合一選舉落幕！沈伯洋曝近日將赴花蓮與團隊討論地方辦公室運作    三立新聞",
-        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1Sbm9hNHIzcFhGdUF0RU5ZVDU2UjJkVkhUV3puZ0plRkVqcVduSmkyLXpGOGtPRV9NZzhHM2sxamtXM2E3UDdELdIBTEFVX3lxTE1wb01lRHQxT1RWQUVZWl9lcHBEYmNfdUtPMHh0SHNmZ2syUjlmQ0pQYmhUSDVHMEdtOTY5OFRWV2lQNzZZbk1tdEhKSG8?oc=5",
-        "published": "2026-12-02",
-        "source": "Google 新聞"
-      },
-      {
-        "title": "成軍三年 花蓮富源國中原民歌謠將代表花蓮出賽 - 國立教育廣播電台",
-        "summary": "成軍三年 花蓮富源國中原民歌謠將代表花蓮出賽    國立教育廣播電台",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBsdXJPLUJBekVjTXRYR2tuMXY3VldNLUxaNWs5bmJYZWM3YndVQk43Wjg2TkRmdnJlMG5BcU1HSDdwSGVNdG5vTDFSQmNsNDNGbFVXRVVyblVKRWYxT0JGX1pwZ2x3WjY3ZGhSVnFB?oc=5",
+        "title": "花蓮全民運動館啟用 溫水泳池、健身房收費一次看 - 客新聞 HakkaNews",
+        "summary": "花蓮全民運動館啟用 溫水泳池、健身房收費一次看    客新聞 HakkaNews",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9JMTZQMVZWaXBWa3ZjX3JEM3J3dktPVXhMaE5WeG55bXNKUndrd05lYlpVTXNxbm9PWXBBQVlHNmkzVG14UVJaS3VRVUU3Tndt?oc=5",
         "published": "2026-12-02",
         "source": "Google 新聞"
       }
     ],
     "health": [
+      {
+        "title": "嘉義市府跨局處攜手守護食安 從源頭管理到消費者保障全面升級 - 嘉義市政府衛生局",
+        "summary": "嘉義市府跨局處攜手守護食安 從源頭管理到消費者保障全面升級    嘉義市政府衛生局",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE44aW5XNjctRUFFUk91c2dCQ1JTY1l2aGpPZUhOYlFhOEtHUXpNQU42Ynl6SWlQQjMtT3FUQ2dNY0JiRnZVOTVCZlRQeDN4QzNqRmdpLVl3SW9QVzgzbDQyc2tHLWhySmpuSGVfeVdkRQ?oc=5",
+        "published": "2026-12-02",
+        "source": "Google 新聞"
+      },
+      {
+        "title": "西柏科技推出NextGen醫療影像系列 四大平台拓展影像整合應用 - DIGITIMES",
+        "summary": "西柏科技推出NextGen醫療影像系列 四大平台拓展影像整合應用    DIGITIMES",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQamhOSFhrSHY5b3lVZ0N1cXBQSjh3WjZfd0dTbmMzU2xFNUFXcGFTTzhxblJjaUQ5VkxsQ1ZHcXNQRHpsdFVkeW9ZbGpEdjN6ZDB5UURGUjdYeFBCOF91U1FVM1lpOF8zaWlQNzZNRmcyUTZSNE5pTXFMZi1HLVNWYndkOWFwdXFPR1ViNWNJZVFmem40bHY4aENR?oc=5",
+        "published": "2026-12-02",
+        "source": "Google 新聞"
+      },
+      {
+        "title": "醫療科技創新突破居家檢測與女性健康研究邁向新里程 - GeneOnline",
+        "summary": "醫療科技創新突破居家檢測與女性健康研究邁向新里程    GeneOnline",
+        "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQMFlrZWFnRDB0MzBzdTMwNkcwVG1QR3p3bHB2YVRxelV2c0hlR0lONEhNUUQ4REN3bkwwdkhmd2JxNVJuenVDazBVRGYySTdtQWxTaVEwMzFHMWZVcjZUb1BhWk9UZllLSUFxemctSTZkZXEzazVXNnhaY3VBaExGUzdBUE0zSmk0SVppR0M1dmM0N21DaTMtZy1sZXlJSmwyNUdnYzlwY0VWSTlpSE9yUEFERHltSjlnekhROUtPUUhFbC1pSnRCWHloTEdjOVd6MVNXQURMWTFIYnAtSjcybWYtLTk2a1NNQkJPVDByZHBHSDhVNlUwWW44SVFteFp1WHg3YjhuRzF3QzJndVlObVZEXy1MWkFHX2V6ektvbnBTbWRqYndFQ0tQVTVuaEJHLWVYM0JOZWx3ZENhUlM0ajI3ZEU2UQ?oc=5",
+        "published": "2026-12-02",
+        "source": "Google 新聞"
+      },
+      {
+        "title": "南市府推動「社會處方箋」 串聯醫療、社福與社區資源打造在地支持網絡 - 台灣好新聞",
+        "summary": "南市府推動「社會處方箋」 串聯醫療、社福與社區資源打造在地支持網絡    台灣好新聞",
+        "url": "https://news.google.com/rss/articles/CBMi0gNBVV95cUxOU2IxVVhOU1ZrWmg3a05yX3VHWU9GU1hPcUx5eXZXMWdhZllYRnhpRnNja0NKdkZvZnVnaTdvaF94VFp4SzZnczYwUUlEaVhnUkFlOElJR1dpaGFybHhuTDdGbF9OOVZHMEYtV1FsMGthRTRUVFlYcENKMUxQa1Zsb2J1dDhua1VNVzdneF9Cc3RmM2ZPUFhaeC1Ra3J4Z1htUTVPNlBUWlB6WGRkRENEanVwb2J2WjlDQ3VYZWI4Wk1pSXRabFdrVEZza2JJcV9Ecl8teXY1RjlQVjRhck5tNGtaOXYyVWE2R2IzckFUbWItQTgtbEpNbVVmclJfMFFCakxFUVRQdkVhNmNiTS1jN2txdnFGNmZRR3FzNW51NGg3QUN0T0NpVkxvQlpuUXQ1eHVIZFNaem01Vk1ZdmRkYUZZRzNGXzlRRUd3Q3pjdW9LVkdmM1dLaDdtYUM3M1hXY0x3MXpyekFjendfOFA3dXFrN0EzbjlnTXMwZFlEbFMyYjk5c2NnejloYVkxQTcxM2hQaGx4MHlnMGs0V2JWQl9HTDFCNFZ0TDRiclpiSDBHV0ZIamFTWk5SSnNDQlRwWHRRcS15UjdyZUxFOWZ4d1R3?oc=5",
+        "published": "2026-12-02",
+        "source": "Google 新聞"
+      },
+      {
+        "title": "生策會提10年醫療科技白皮書整合疾病照護產業進軍海外| 產經 - 中央社 CNA",
+        "summary": "生策會提10年醫療科技白皮書整合疾病照護產業進軍海外| 產經    中央社 CNA",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1oVVpoVmllOFJ3WGNMX3BoZGx3WnJ6T3dHeXdYa3N5VktRUDhMRERTS0ZnZ2dnZVp0Mnh2Xzg2UUpoUkZnSllsaGYtOE1fQTZ3V250TElhT2VzaXd6d3c?oc=5",
+        "published": "2026-12-02",
+        "source": "Google 新聞"
+      },
+      {
+        "title": "〈醫療科技展〉台灣醫療科技展邁入十週年 生策會推HXOVA新品牌助攻產業走向國際 - 鉅亨網",
+        "summary": "〈醫療科技展〉台灣醫療科技展邁入十週年 生策會推HXOVA新品牌助攻產業走向國際    鉅亨網",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1HZUJXSVRkenF6UjhiVEJhVUc4V0pCTWwzSXNYWkZ2UzRYcUY2bFBURUpiOUJxUC1OcVBORDBQeE4xSnhDUUZRa0JFclRkclU?oc=5",
+        "published": "2026-12-02",
+        "source": "Google 新聞"
+      },
+      {
+        "title": "專業醫療守護山林 雪霸攜手苗醫簽署MOU - 原住民族文化事業基金會",
+        "summary": "專業醫療守護山林 雪霸攜手苗醫簽署MOU    原住民族文化事業基金會",
+        "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBNWnZJb1IxYjRKRl9BX2ZDZmRPV2l2a0RQNFJVS2tOX1ZLNmxwZjVmSF9ZX1YzQndYNlZnenV0WHJhSGIzaHc?oc=5",
+        "published": "2026-12-02",
+        "source": "Google 新聞"
+      },
+      {
+        "title": "原醫大會第3天 聚焦傳統與現代醫療協作 - 原住民族文化事業基金會",
+        "summary": "原醫大會第3天 聚焦傳統與現代醫療協作    原住民族文化事業基金會",
+        "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE0xUFZlUjBSNDAxWExKRDVJTU5WQzlXa3NYRDZGMVVXQVZnbVFKbUw3cUM5c3pXaC1FdjNXaHRQOEJtYTJOY1E?oc=5",
+        "published": "2026-12-02",
+        "source": "Google 新聞"
+      },
+      {
+        "title": "泛太平洋原醫聚桃園 談部落長照、醫療新模式 - 原住民族文化事業基金會",
+        "summary": "泛太平洋原醫聚桃園 談部落長照、醫療新模式    原住民族文化事業基金會",
+        "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1WVU9icm9ob3l0eHVwcE5kdmFXdVg1MGJUV0hCNEVPc2VFa1pSWDNCOXR3U1loQ01jd0RJODQ0RlctNjQ1UGc?oc=5",
+        "published": "2026-12-02",
+        "source": "Google 新聞"
+      },
+      {
+        "title": "高雄市今日啟動醫療淨零低碳永續大聯盟擴大跨院合作推動低碳轉型從9家市立醫院擴展全市醫療院所串聯學研、產業與綠色金融資源 - 高雄市政府衛生局",
+        "summary": "高雄市今日啟動醫療淨零低碳永續大聯盟擴大跨院合作推動低碳轉型從9家市立醫院擴展全市醫療院所串聯學研、產業與綠色金融資源    高雄市政府衛生局",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZjZ4cU1nX3B1VXZWT3NSRF9meVc2Z1Vab09jZXJVZkN4a1p1Z0RvZmI4NDBBcTZwc2lSMXdGc19ZOS0zOXRUeTZDTEMzMzlxZXcxV2NEd0R0M1U0YkwwWWN2Z28yUERGX1k3OXp6cGZ1Z1Z0eU5ST2Z4eGZYUTR1M0Y2SmwxVE9FRHJnSThDbEFFTnZkLVhSUGVLUkU3MmhfbHJfMw?oc=5",
+        "published": "2026-12-02",
+        "source": "Google 新聞"
+      },
+      {
+        "title": "生策會揭十年出海藍圖醫療領軍打造兆元產業新契機- 產業 - 工商時報",
+        "summary": "生策會揭十年出海藍圖醫療領軍打造兆元產業新契機- 產業    工商時報",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTRUw3dWViV2dRd0xrSXBMcmF4cjRrdURSQ2VFOThqWTFhSDUwaGlKYmR0TG02SENqVEplREdNUlNKV19fX0ZDUkdwdy1Sd1NLckptYzRKbEVCeWg0RFR3?oc=5",
+        "published": "2026-12-02",
+        "source": "Google 新聞"
+      },
+      {
+        "title": "高雄市首創「居家醫療」新政策 - 國立教育廣播電台",
+        "summary": "高雄市首創「居家醫療」新政策    國立教育廣播電台",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE54VXVuZHRFNzhMTFJIcVNXMEVzajZGTzI3UklEZ2VoNHdBZXhRNW4yYjVNaC1Ydk50ZEJpVWMwaGpzdHhMYThmMkFWZVpVQjkxQlprbzljUUk3Sy1Pc3AxZ2M5ZHRPa1Jz?oc=5",
+        "published": "2026-12-02",
+        "source": "Google 新聞"
+      },
       {
         "title": "近一年31條代駛、5條停駛　公路局檢討國道客運路網整併",
         "summary": "（中央社記者黃巧雯台北2日電）公路局統計，近一年共31條國道客運路線由其他業者代駛，另有5條路線停駛，主因疫情後旅運習慣改變、雙鐵具時間優勢及駕駛人力短缺，部分路線需求下滑，須進行路網檢討與整併。",
@@ -361,34 +438,48 @@
         "source": "中央社・生活"
       },
       {
-        "title": "台灣睽違12年再辦原住民醫師大會 已故「超人醫師」獲表揚",
-        "summary": "（中央社記者沈佩瑤台北2日電）睽違12年，「泛太平洋地區原住民醫師大會」再度由台灣舉辦，來自6個國家、逾400名國外原住民醫師與學者齊聚交流。大會特別頒獎致敬已故「超人醫師」徐超斌，表揚畢生奉獻南迴。",
-        "url": "https://www.cna.com.tw/news/ahel/202612020151.aspx",
+        "title": "遠傳前進台灣醫療科技展 AI科技點亮健康台灣 - 中央社 CNA",
+        "summary": "遠傳前進台灣醫療科技展 AI科技點亮健康台灣    中央社 CNA",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5MSV9rTWtUM1VDanFCY0g2WHlCMnZEWVYxUlpqdmJNaHUtN3A5NW9reTNTam9TbjR4dElNOEpacm1tcjJ1Vzk0R3V6NHNaUUdaT1RDcVAyMDYwUQ?oc=5",
         "published": "2026-12-02",
-        "source": "中央社・生活"
+        "source": "Google 新聞"
       },
       {
-        "title": "疾管署：M痘病例激增43%　變種Ib型成主流株更易家戶內傳播",
-        "summary": "（中央社記者沈佩瑤台北2日電）疾管署統計，今年迄今新增77例M痘確定病例，比去年同期大幅上升43%，光11月就增19例，多因不安全性行為，且Ib型取代II型成主流株，更易家戶內傳播，呼籲盡速完成接種2劑疫苗。",
-        "url": "https://www.cna.com.tw/news/ahel/202612020142.aspx",
+        "title": "《美股主題週報》遠距醫療平台—HIMS、DOCS - 台視全球資訊網",
+        "summary": "《美股主題週報》遠距醫療平台—HIMS、DOCS    台視全球資訊網",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZmJKck1kREZXc0dlek5HSDhkdDZvLW5DMEpudVdTVTEzWG4tY0ZjNWNkMGxqQ1JPd29DNzEtaDJLMmNIYU9RN3p6SDhSaHliNlhYbW1NSGpmOFh6a2RfUHE3ZHVaZFBCREtPYkFyOXhzVjlaT1QtZlo5U0lmSG96RjlaeHRTSGR6WTIwWGRVZm53bGdKV0ctWWFRSkI?oc=5",
         "published": "2026-12-02",
-        "source": "中央社・生活"
+        "source": "Google 新聞"
+      },
+      {
+        "title": "南投天池山莊遭控食安問題 山友12人集體腹瀉 - 公視新聞",
+        "summary": "南投天池山莊遭控食安問題 山友12人集體腹瀉    公視新聞",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBFYm94UmZVNDlyNTlFVFRrTG5ncUlPdklkclNEWENHaHh6NXZOalZRMENZUEFMRERxOEhOdkJwMmwtb2RaeGFRck0zYUdVLXc?oc=5",
+        "published": "2026-12-02",
+        "source": "Google 新聞"
       }
     ],
     "knowledge": [
+      {
+        "title": "地中海累積數十年廢棄輪胎 環團指致長期汙染",
+        "summary": "車輛行駛後殘留在路面的輪胎碎屑，最後流入河川海洋，進入我們的食物鏈，讓人們吃下可能致癌的物質，是近年新興的環境研究科目。法國國家科學研究中心所屬的地中海海洋研究所團隊，目前正在蒐集、累積樣本，希望提供足夠的科學證據，促請立法機關要求輪胎製造商禁用有毒的成分。",
+        "url": "https://news.pts.org.tw/article/838348",
+        "published": "2026-12-02",
+        "source": "公視新聞"
+      },
+      {
+        "title": "福衛八號首顆衛星升空滿週年 第二顆預計明年2月發射",
+        "summary": "我國第一個自製光學遙測衛星星系「福爾摩沙衛星八號」，首顆齊柏林衛星，已經升空滿周年了，近期太空中心陸續公布回傳的台灣地貌畫面，都能透過衛星清楚捕捉，而福衛八號第2顆衛星，預計明（2027）年2月就會升空，未來更能透過衛星高解析度的影像和AI技術結合，強化土地監測，還有災害預警。",
+        "url": "https://news.pts.org.tw/article/838345",
+        "published": "2026-12-02",
+        "source": "公視新聞"
+      },
       {
         "title": "日本土佐和紙特展成大登場　藝師分享千年工藝",
         "summary": "（中央社記者張榮祥台南2日電）「薄如蟬翼：日本土佐和紙的世界挑戦」特展在成大歷史文物館展至12月16日，土佐和紙手漉藝師浜田治、日本紙保存修復專家一宮佳世子今天更和成大師生交流，分享千年工藝發展。",
         "url": "https://www.cna.com.tw/news/acul/202612020278.aspx",
         "published": "2026-12-02",
         "source": "中央社・文化"
-      },
-      {
-        "title": "參選前先付錢！選舉保證金保證了什麼？【新聞實驗室】",
-        "summary": "這次九合一地方選舉登記參選人數近2萬人，其中有8千多人落選，如果得票數沒達到門檻，候選人就無法領回3到120萬元的保證金。中選會今（2026）年下修各公職保證金門檻，不過近幾屆九合一選舉保證金未退還金額皆逾1億元。參選一定要用錢來衡量嗎？其他國家怎麼做？",
-        "url": "https://news.pts.org.tw/article/837693",
-        "published": "2026-12-02",
-        "source": "公視新聞"
       },
       {
         "title": "國家鐵道博物館學術研討會落幕　盼逐步形塑台灣「鐵道學」",
@@ -403,20 +494,6 @@
         "url": "https://www.cna.com.tw/news/acul/202612020226.aspx",
         "published": "2026-12-02",
         "source": "中央社・文化"
-      },
-      {
-        "title": "台南七股魚塭周邊出現廢棄黃土 環團憂下雨污水危及養殖水質",
-        "summary": "台南七股的文蛤養殖區旁，近來冒出一座3層樓高的黃土山，當地民眾控訴，近半年砂石車頻繁進出填土，不僅風沙漫天，環團透過空拍更質疑，這片超過6公頃的土堆裡混雜了紅磚與不明黑土，一旦下雨污水流入周邊水道，恐怕會危及養殖水質，甚至威脅保育類黑面琵鷺的棲地。",
-        "url": "https://news.pts.org.tw/article/838256",
-        "published": "2026-12-02",
-        "source": "公視新聞"
-      },
-      {
-        "title": "美方稱俄烏停戰磋商有進展 庫許納：近期提研擬方案",
-        "summary": "俄羅斯1日對烏克蘭發動無人機和飛彈攻擊，首都基輔至少5死、數十傷。烏克蘭總統澤倫斯基警告，烏國防空能力有限，俄方正藉此弱點攻擊、分裂國家。至於戰後安全安排，已由美、烏及歐洲持續磋商。美國特使庫許納表示，相關討論已有進展。另一方面，北約首度在芬蘭舉行聯合軍演。波蘭承諾，若北約東翼國家遭攻擊，將立即提供支援。",
-        "url": "https://news.pts.org.tw/article/838262",
-        "published": "2026-12-02",
-        "source": "公視新聞"
       },
       {
         "title": "韓國12/15將推政府AI服務　強化國家資料保護",
@@ -438,13 +515,6 @@
         "url": "https://www.cna.com.tw/news/ait/202612020030.aspx",
         "published": "2026-12-02",
         "source": "中央社・科技"
-      },
-      {
-        "title": "科學變成信仰——是在尋找答案，還是捍衛立場？ - 鏡週刊Mirror Media",
-        "summary": "科學變成信仰——是在尋找答案，還是捍衛立場？    鏡週刊Mirror Media",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9vLVFDM2s1bnF4Q0dRNEZ3UVNEVzJNUU4tdWRnczVlMmNkNURoeDNia2FfNlBwUVBqYlBMRFIyeEgwZE5zRUxwaEVVWjNzaXEwV2dhdTN1WU5YWVFOV0RiUEx2NGw?oc=5",
-        "published": "2026-12-01",
-        "source": "Google 新聞"
       },
       {
         "title": "輝達發表太空資料中心專用超級電腦　預計2027年升空",
