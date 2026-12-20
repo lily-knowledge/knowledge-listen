@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 23:16 台灣時間",
+  "updated_at": "2026-12-20 08:30 台灣時間",
   "sections": {
     "invest": [
       {
@@ -21,7 +21,9 @@
         "summary": "（中央社班加羅爾/倫敦/巴黎19日綜合外電報導）人工智慧（AI）快速發展，正改變全球就業市場，其中印度資訊科技業首當其衝，年輕世代就業機會受到影響，初階白領職缺縮減。",
         "url": "https://www.cna.com.tw/news/aopl/202612190164.aspx",
         "published": "2026-12-19",
-        "source": "中央社・產經證券"
+        "source": "中央社・產經證券",
+        "explanation": "根據中央社綜合外電報導，人工智慧快速導入企業營運後，全球就業市場正出現結構性變化，首當其衝的包括印度資訊科技產業，以及剛進入職場、仰賴初階白領工作的年輕族群。報導指出，企業對部分入門職位的需求正在縮減，原因是AI可協助處理資料整理、基礎程式撰寫、客服回覆、文件製作等重複性較高的工作。不過，這並不代表所有職位都會被取代，而是企業對新進人員的工作內容與能力門檻正在改變。\n\n從運作原理來看，企業導入生成式AI與自動化工具後，原本需要多名初階人員分工完成的流程，可能由較少的人力搭配AI完成。對雇主而言，這有助於提升效率、縮短交付時間，也可能降低部分營運成本；但對求職者而言，傳統作為職場起點的職缺若減少，累積實務經驗的管道就可能變窄。印度長期是全球IT外包重鎮，許多工作涵蓋軟體維護、測試、客服與後勤支援，因此AI導入的影響特別受到關注。\n\n仍待確認的是，這波職缺縮減究竟是AI取代人力的長期趨勢，還是受到景氣循環、企業削減支出與招聘放緩等因素共同影響。報導摘要未提供各國職缺減少的具體規模，也未說明不同產業、年齡層或技能類型的差異。可以合理推測，未來企業可能更重視能運用AI工具、具備溝通協作與專業判斷能力的人才；但這屬於趨勢判讀，實際影響仍需觀察後續就業數據、企業招募政策與教育訓練是否同步調整。",
+        "explanation_date": "2026-12-20"
       },
       {
         "title": "智邦：非屬美列管實體　與華運無股權關係將申請BIS更正",
@@ -112,12 +114,45 @@
         "summary": "（中央社倫敦18日綜合外電報導）三星電子（Samsung）、Anthropic、輝達（Nvidia）及蘋果（Apple）等科技大廠紛傳對人工智慧（AI）領域的新投資消息，激勵華爾街在經歷數個交易日震盪後強勁反彈，歐洲股市今天隨全球股市走揚。",
         "url": "https://www.cna.com.tw/news/afe/202612190003.aspx",
         "published": "2026-12-19",
-        "source": "中央社・產經證券",
-        "explanation": "歐洲股市18日跟隨全球市場回彈，主要動力來自科技產業再度傳出人工智慧投資消息。根據中央社綜合外電報導，三星電子、Anthropic、輝達與蘋果等公司，近期都有與AI領域相關的新投資動態，帶動華爾街在連續幾個交易日震盪後明顯反彈，也讓歐股同步走高。這反映市場對AI長期成長題材的信心暫時回溫。\n\n從財經背景來看，AI投資不只關乎軟體模型，也牽動晶片、資料中心、雲端運算、記憶體、伺服器設備與終端裝置等供應鏈。當大型科技公司宣布擴大布局，市場通常會解讀為未來資本支出與商業應用可能持續成長，因此提高對相關企業營收、訂單與獲利的期待。輝達被視為AI運算晶片的重要供應商，三星則涉及記憶體與半導體產業，蘋果的布局也可能影響消費性電子產品的AI功能發展；Anthropic則屬於生成式AI模型的重要業者。\n\n不過，這次報導未說明各家公司投資的具體金額、時程、合作對象或預期效益，市場後續仍須觀察正式公告與財報資訊。股市上漲也不代表AI投資必然立刻轉化為獲利，企業仍要面對高額建置成本、技術競爭、能源需求與監管風險。若以假設情境來看，大型科技公司若持續增加資料中心支出，可能有利上游晶片與設備需求；但若投資回收不如預期，市場對高估值科技股的波動也可能加大。",
-        "explanation_date": "2026-12-19"
+        "source": "中央社・產經證券"
       }
     ],
     "world": [
+      {
+        "title": "川普：調查中國是否介選尋獲敏感文件　專案小組續運作至明年",
+        "summary": "（中央社華盛頓19日綜合外電報導）美國總統川普（Donald Trump）今天表示，他已要求調查中國是否干預2020年大選的白宮專案小組，持續工作至2027年1月28日。",
+        "url": "https://www.cna.com.tw/news/aopl/202612200006.aspx",
+        "published": "2026-12-20",
+        "source": "中央社・國際焦點"
+      },
+      {
+        "title": "古巴總統：不願與美交戰　侵略者將面臨人間煉獄",
+        "summary": "（中央社哈瓦那19日綜合外電報導）古巴總統狄亞士－卡奈（Miguel Diaz-Canel）今天表示，他不希望與美國發生任何軍事衝突，但警告，任何人若攻擊古巴，都將面臨「人間煉獄」。",
+        "url": "https://www.cna.com.tw/news/aopl/202612200005.aspx",
+        "published": "2026-12-20",
+        "source": "中央社・國際焦點"
+      },
+      {
+        "title": "紐時稱AI擬接手部分航管工作　美FAA駁斥",
+        "summary": "（中央社華盛頓19日綜合外電報導）「紐約時報」報導，美國聯邦航空總署（FAA）官員正推動由人工智慧（AI）接手部分目前由航空交通管制員執行的工作。FAA今天駁斥這項報導。",
+        "url": "https://www.cna.com.tw/news/aopl/202612200004.aspx",
+        "published": "2026-12-20",
+        "source": "中央社・國際焦點"
+      },
+      {
+        "title": "塞爾維亞炸藥工廠大爆炸　紐時：美情報指俄軍情局主使",
+        "summary": "（中央社華盛頓19日綜合外電報導）美國官員及一名知悉調查內情的盟國情報官員透露，美國情報體系評估認為，俄羅斯軍事情報局（G.R.U.）是塞爾維亞一座炸藥工廠發生劇烈爆炸的幕後主使者。",
+        "url": "https://www.cna.com.tw/news/aopl/202612200003.aspx",
+        "published": "2026-12-20",
+        "source": "中央社・國際焦點"
+      },
+      {
+        "title": "黑海3商船遭無人機攻擊　羅馬尼亞總統控俄羅斯幕後操縱",
+        "summary": "（中央社布加勒斯特19日綜合外電報導）羅馬尼亞總統達恩今天表示，3艘商船昨天在黑海羅馬尼亞領海內或附近遭無人機攻擊，俄羅斯「無疑」是幕後黑手。歐洲聯盟理事會主席柯斯塔對俄國此舉嚴厲譴責。",
+        "url": "https://www.cna.com.tw/news/aopl/202612200002.aspx",
+        "published": "2026-12-20",
+        "source": "中央社・國際焦點"
+      },
       {
         "title": "印度煤礦場爆炸增至50死　約8名礦工受困地下",
         "summary": "（中央社阿散索爾19日綜合外電報導）印度東部一座煤礦場日前發生爆炸，事發至今已過6天，死亡人數攀升至50人。救援人員受到積水與局部積聚的有毒氣體阻礙，今天依然難以深入礦坑最深處，目前約有8名礦工仍下落不明。",
@@ -194,41 +229,6 @@
         "url": "https://www.cna.com.tw/news/aopl/202612190130.aspx",
         "published": "2026-12-19",
         "source": "中央社・國際焦點"
-      },
-      {
-        "title": "台積電帶動效應　德國薩克森邦21機構打造台灣樞紐",
-        "summary": "（中央社記者林尚縈柏林19日專電）台積電赴德設廠帶動台德交流升溫，德國薩克森邦政府昨天公布由21家機構共同簽署的合作意向書，盼以半導體產業為基礎，將對台合作拓展至人才培育、學術研究及文化交流等領域，攜手打造德國「台灣樞紐」（Taiwan-Hub）。",
-        "url": "https://www.cna.com.tw/news/aopl/202612190126.aspx",
-        "published": "2026-12-19",
-        "source": "中央社・國際焦點"
-      },
-      {
-        "title": "微軟加速導入後量子加密技術　因應AI威脅",
-        "summary": "（中央社華盛頓18日綜合外電報導）美國國家安全局（NSA）警告，人工智慧（AI）技術突破對密碼學構成重大威脅後，微軟（Microsoft）今天表示，將加速在關鍵產品與服務中導入更強大的後量子密碼技術。",
-        "url": "https://www.cna.com.tw/news/aopl/202612190125.aspx",
-        "published": "2026-12-19",
-        "source": "中央社・國際焦點"
-      },
-      {
-        "title": "中東戰爭爆發以來　荷莫茲海峽周邊發生逾200起商船遇襲事件",
-        "summary": "（中央社巴黎18日綜合外電報導）法新社彙整的事故通報資料顯示，自中東戰爭爆發以來，荷莫茲海峽（Strait of Hormuz）及周邊海域已發生至少200起經確認的商船遇襲事件。",
-        "url": "https://www.cna.com.tw/news/aopl/202612190119.aspx",
-        "published": "2026-12-19",
-        "source": "中央社・國際焦點"
-      },
-      {
-        "title": "洪水襲厄瓜多釀11死12失蹤　聖嬰現象持續發威",
-        "summary": "（中央社基多18日綜合外電報導）南美洲國家厄瓜多持續受到聖嬰現象影響，當地緊急救援單位表示，西部城鎮聖維森特及曼塔今天遭受強烈洪水侵襲，至少造成11人死亡，另有12人失蹤。",
-        "url": "https://www.cna.com.tw/news/aopl/202612190116.aspx",
-        "published": "2026-12-19",
-        "source": "中央社・國際焦點"
-      },
-      {
-        "title": "憂心AI安全疑慮　Google再有工程師公開請辭",
-        "summary": "（中央社加州舊金山18日綜合外電報導）繼本月稍早一名Google工程師因憂心人工智慧（AI）安全疑慮而公開請辭後，今天再有一名Google工程師跟進。",
-        "url": "https://www.cna.com.tw/news/aopl/202612190114.aspx",
-        "published": "2026-12-19",
-        "source": "中央社・國際焦點"
       }
     ],
     "hualien": [
@@ -289,37 +289,23 @@
         "source": "中央通訊社"
       },
       {
-        "title": "張峻陣營：選務爭議票數逾2千張　將提花蓮縣長選舉無效之訴",
-        "summary": "（中央社記者張祈花蓮縣12日電）花蓮縣長選舉重新計票作業完成，張峻委任律師魏辰州今天表示，追近逾120票，多個投開票所存在嚴重選務違法問題，爭議票數超過2000張，足以影響選舉結果，將提選舉無效之訴。",
-        "url": "https://www.cna.com.tw/news/aipl/202612120103.aspx",
-        "published": "2026-12-12",
-        "source": "中央通訊社"
-      },
-      {
-        "title": "游淑貞兌現承諾！花蓮普發現金2萬元 明年3～5月發放 - 台灣新聞雲",
-        "summary": "游淑貞兌現承諾！花蓮普發現金2萬元 明年3～5月發放    台灣新聞雲",
-        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE13VWZ6cDhzUUJtNDg2aXdqR0tOLXU3SXF2Q2FGWFpqQTlqMnlqV3p1T3Z6OTkzY3FKaVQyTlQyY29QMXBBX0cw?oc=5",
+        "title": "花蓮議會龍頭之爭 綠營初步不推人選 - 自由時報",
+        "summary": "花蓮議會龍頭之爭 綠營初步不推人選    自由時報",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5mRDlTZFNHdWp3NlhVdTdWejVZSUlUZDh3Yy1Ua1o1RjZ5YXNsMjFkUjVtZnFwOXdQS2VYcWJsQ3IzQXVsODFyWUhuQUhkcDhVaGRiN1hycjVHT1JGcGFKMtIBZkFVX3lxTFBLMUthdmQxdkZNbGlKWnFmTjdFYlRVTHExdV85OV9wbzhHd1d6bmV6R24wNGxhcUtqUllqR3kwaTk5T3VnWDByVnhjRWNRcE1pam9QWmsyVWw4eDBvQ2E2eldCZXVpZw?oc=5",
         "published": "2026-12-19",
         "source": "Google 新聞"
       },
       {
         "title": "【游淑貞宣布「花蓮普發2萬」！爭取最快3月開始發放】\n（#大表哥） - Facebook",
         "summary": "【游淑貞宣布「花蓮普發2萬」！爭取最快3月開始發放】\n（#大表哥）    Facebook",
-        "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxQeDJSV3lyTENqZlNJVkE5UnlmV1luaThzbUhIRWJrTFlENEs3S3RHM3ZjaWxhZFI0VFdfUmZoTWVCeFhrUExhMkxvLWJjRndPNXJOdUxZLU5HcmJTT2N5cVo2WkE1dDkzSk5PdExseWY4eDZDdGg5V253eEhsdzVmRzNBS2lsc25Pcy1HbjNGcmxOYUR4LWFVSnF5TFpTNmJGUWtRQzVpenFVZkZIa2xKNW1MRFN1ZnJtVUVGZHMxTlhYSnIxbTdhRlROTUZkV3c1V0hMeU9xNHpaMTNXZm5hUVB3cDVOOHY2d1hCWUY1ZGY4dDBSeVEyQ2hITDVzcTVMVlVpU19DeUI3X3lyQ0h2VDFBZDVMaENXSnFBNWFBV3lKZE4ybEt3R1ZCYW9BMXJOb1Rabzl2WThORTFKZ0YwT1NhbmRsLTJJS0VPLVp1OGtCd2M5QUxLdkxzQVJ5bXVpVnNKSVpzMFhxTU54QkRFREI4dEQ?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxNM2dUek12dndJXy0yblhNUjNLS0tweXBKRHhLcHFXMGlPd0sxei1SbU1lbVFzWEllV09VakF6SzlGLUs1TFJDZ1pHZ196b3hncWJzejRaajNqQi1rQ3NpMll1N0xMeXZFazdrSVRZb3BjSjlDWW5JZVZMYXdwLVNJMlBZLUdJTWlYZEZldXJZQU1GVlViaDhIYWYyYnp6M0MyZ29wT2VKdURzWU1LVzNCcGpfOHJJNTh1RVJsYlVZZjRaVzhJYk9DRzVfQUZUeEhndXFDT2tXcHMyb2dSeEkyQmhlTWRPTmQ2MERyeURpN1NNQklQY09ZOHBzSHNLUjJES0JnQ0ZsV2R1Q0d5TWsxRHE3azBWYU1kN3h0ZTBFQ0NmQTVwUDFxazZGSy11WGU5VmM3dGxhcmdrRlhKb2F1bjlkc2t2TXJhNFBhSjVNRktGb25ocHoxRkRsTG5QLXFoQV92N1RDZGVpak1aRVJQeXB2Yw?oc=5",
         "published": "2026-12-19",
         "source": "Google 新聞"
       },
       {
-        "title": "花蓮普發現金2萬元有譜？游淑貞曝發放時程 最快明年3月入袋 - 鏡週刊Mirror Media",
-        "summary": "花蓮普發現金2萬元有譜？游淑貞曝發放時程 最快明年3月入袋    鏡週刊Mirror Media",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLRjlPVDJULVBTV2ZTa0cwSVpBcWU5QlU1MG9JaFNaOU4yWU1vZmZyd2l6QkxMUEJyNTlJUmZxYXl3S2p4MmhPeTZENTFjQ3NGRlhOWFJwNkJ0VlU?oc=5",
-        "published": "2026-12-19",
-        "source": "Google 新聞"
-      },
-      {
-        "title": "黃紹明高票連任花蓮縣退伍軍人協會理事長 新屆理監事名單出爐 - 波新聞",
-        "summary": "黃紹明高票連任花蓮縣退伍軍人協會理事長 新屆理監事名單出爐    波新聞",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8zQmZyOUlxZ1F2SWgwNFZvcVlkaThUUFBoWWFrNUNBS2pySnd2UkRXZWFPV1pzS29RaWZYeXY2aUhQUm1YazNFZmROalpzd2Q2eWJVQkxna2ZGdThNVXJjcHpoNA?oc=5",
+        "title": "花蓮普發2萬元時間表出爐 游淑貞：力拚明年3月發放、最遲5月完成 - 17news民生好報",
+        "summary": "花蓮普發2萬元時間表出爐 游淑貞：力拚明年3月發放、最遲5月完成    17news民生好報",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0xTGVhQXYyQ1VQSC0xZ3VyUWRCQnV2UUxNNnV4Zk1UN29udmd5UXItdlJLMDdZSVh4amtKSk5QWWNIR0J3bjhGT1FR?oc=5",
         "published": "2026-12-19",
         "source": "Google 新聞"
       },
@@ -331,21 +317,49 @@
         "source": "Google 新聞"
       },
       {
-        "title": "愛花蓮盃棒球賽開打13支隊伍以球會友展現運動風采 - 中華新聞雲／中華日報",
-        "summary": "愛花蓮盃棒球賽開打13支隊伍以球會友展現運動風采    中華新聞雲／中華日報",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ZVzJIMWd4aE9pdDNBMWQ2TkR5V2t0MURNbjIyU0NIVGVlOWVEU1JSczMtbzR6UlBITjhueTB0Zjc5YU5lcDdYMU0wR3pzRVVxc3c?oc=5",
+        "title": "游淑貞兌現承諾！花蓮普發現金2萬元 明年3～5月發放 - 台灣新聞雲",
+        "summary": "游淑貞兌現承諾！花蓮普發現金2萬元 明年3～5月發放    台灣新聞雲",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE13VWZ6cDhzUUJtNDg2aXdqR0tOLXU3SXF2Q2FGWFpqQTlqMnlqV3p1T3Z6OTkzY3FKaVQyTlQyY29QMXBBX0cw?oc=5",
         "published": "2026-12-19",
         "source": "Google 新聞"
       },
       {
-        "title": "遠百聖誕星願傳愛不間斷 花蓮市攜手各界圓夢200名孩童 - 中華新聞雲／中華日報",
-        "summary": "遠百聖誕星願傳愛不間斷 花蓮市攜手各界圓夢200名孩童    中華新聞雲／中華日報",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE83bkRUWURmeUI2b05Ydzg0S3lEUXlZRmlPckFaTFk3ZmlOZVYzc0ZRcVFrU3FJVFZxTEl2Z2F6ZHFfMEJ3TTZ6YzRJSWdWb2dSVFE?oc=5",
+        "title": "花蓮鐵道文化園區 養護百年老樹見成果 - 客家電視台",
+        "summary": "花蓮鐵道文化園區 養護百年老樹見成果    客家電視台",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5zQ1B2QzNXbDl1ZEFCQ2prUTdkVkRxUG1SQkJHWDRQVzdGMHRVb3AxYk1OU0VLQm9EaVk5QXBTYllFTWNJQXRfM3Faemtpa3A0NmJIRVpvd0t3RnhCUlYxRGdmT2dUQQ?oc=5",
+        "published": "2026-12-19",
+        "source": "Google 新聞"
+      },
+      {
+        "title": "花蓮普發現金2萬元有譜？游淑貞曝發放時程 最快明年3月入袋 - 鏡週刊Mirror Media",
+        "summary": "花蓮普發現金2萬元有譜？游淑貞曝發放時程 最快明年3月入袋    鏡週刊Mirror Media",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLRjlPVDJULVBTV2ZTa0cwSVpBcWU5QlU1MG9JaFNaOU4yWU1vZmZyd2l6QkxMUEJyNTlJUmZxYXl3S2p4MmhPeTZENTFjQ3NGRlhOWFJwNkJ0VlU?oc=5",
+        "published": "2026-12-19",
+        "source": "Google 新聞"
+      },
+      {
+        "title": "兌現選前承諾｜花蓮普發現金2萬元，游淑貞：力拚明年3月發放、最遲5月完成！ - 台灣華報",
+        "summary": "兌現選前承諾｜花蓮普發現金2萬元，游淑貞：力拚明年3月發放、最遲5月完成！    台灣華報",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE84YTRuNlVMYzk3ZDM3QUdPaGs2Z0RhYnZyM3BXS0F5TUFrbk9mbTNhZFlqUGNtRnRDNHVfbmJjLTJ3djVueEhLY2p1ZGpGZFlpb2dEVVN3TEEwWUdMU3NGeXNTS2pvS0dYUDFz?oc=5",
         "published": "2026-12-19",
         "source": "Google 新聞"
       }
     ],
     "health": [
+      {
+        "title": "-強化在地醫療資源 陳福海：健全離島照護體系 - 金門日報",
+        "summary": "-強化在地醫療資源 陳福海：健全離島照護體系    金門日報",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ieDZId2l2QUxtdmJDZWh4ZE5kN250T3V6cDBUc3ZESEZVNXZ3RVd6ZnNKZV9YcmlaMGVrT2I1aHdsLWh1aVhhRktsNm5OTGJyWnR3dl9BU2E?oc=5",
+        "published": "2026-12-19",
+        "source": "Google 新聞"
+      },
+      {
+        "title": "賴清德：AI新十大建設結合智慧醫療 建構臺灣智慧國力 - Yahoo股市",
+        "summary": "賴清德：AI新十大建設結合智慧醫療 建構臺灣智慧國力    Yahoo股市",
+        "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxPQ3FYZW5FSl9COXlKdURoMFUxQTA0enhrSW1sc1FkSm1GMzlfSHdGZ0UzRjVXTnhfdkdEcVNuakJXNC1Namd3ZEpPVXZZXzR6ZmpfTGNURDRYTVJGWWdrMUpGME1iUEhZX3Z6U0N1cllLY0RpamJhSks0b19pZ1U2aFB6RkhqZGpGQTQxWTFPQVFJdGhVdGR0RndfcUYxR0FfeDZFeW1ydFlSRU4zdndtdEhOTHMwSFkwWXJHUmZZSG1jY1lVZGdHd3VUam43dE95LVNGYzdlUXQxWHE4ZFpaTXdRUDk4Z2xzaV84RFcwZ1FlR21aRDJDSmc2dzNEUzgxOU5MMVd6bXIxVGhncVZhT2xFVGhBVURIS0d6Wko4TmJCOUlKUE1wNElhMVhkSFlDT2RrTVpFdS1HY0FaczNIQWRlc0RuaHRHSTZHRUxRNUlrRFktUlJmSVNDZk0teDlpMG1QRVpEb3c?oc=5",
+        "published": "2026-12-19",
+        "source": "Google 新聞"
+      },
       {
         "title": "自由開講》急診轉院獎勵加碼 還要補上區域醫療斷點 - 自由評論網",
         "summary": "自由開講》急診轉院獎勵加碼 還要補上區域醫療斷點    自由評論網",
@@ -389,13 +403,6 @@
         "source": "Google 新聞"
       },
       {
-        "title": "2026疫苗十大新聞出爐！健康幣、公費疫苗新制受關注 - 健康醫療網",
-        "summary": "2026疫苗十大新聞出爐！健康幣、公費疫苗新制受關注    健康醫療網",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9fQ3VVeXU0WFpaa0JZOWZubjBIa28tMHp1blFFaGl2ZDA5OGUtMTR0RmxZZkkwbVFVbWdtS184ck1NMGZYcVBmdzN5TzBxY1ZtYXRRX0tR?oc=5",
-        "published": "2026-12-19",
-        "source": "Google 新聞"
-      },
-      {
         "title": "七美鄉衛生所榮獲第9屆政府服務獎 展現離島健康照護創新服務 - 自由健康網",
         "summary": "七美鄉衛生所榮獲第9屆政府服務獎 展現離島健康照護創新服務    自由健康網",
         "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9uY2JvU2hFVVlzRHpnM3VBMGxibDZyMXdYYmtlQnZVeU13UFhjTmN3Y2QtVGlETWVOSW4xSHhBNGlzYnhwbHBvcUlMRHB6eWVFdU1XSkV5RU1GSlJpcnZ1ZWZhblc?oc=5",
@@ -422,13 +429,6 @@
         "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zd1VQWXpHakFBb1dfNFlzOG1ZVE1yLTVDYTdVVDRKT0t3emhkT3gxUkRMd3RMSnpvMTV6d213WXAwV3ZmbjJwWXFNYWVZaXdlTzNhbjJaX3ppb01wbFlWUEp0RVM?oc=5",
         "published": "2026-12-19",
         "source": "Google 新聞"
-      },
-      {
-        "title": "中市府在咬人狗坑步道設篩檢站　防茲卡病毒疫情擴散",
-        "summary": "（中央社記者趙麗妍台中19日電）台中60多歲男性確診本土茲卡病毒感染症。台中市政府今明2天在咬人狗坑登山步道等處設立3處採檢站，呼籲近期曾前往個案活動區域的民眾接受篩檢。",
-        "url": "https://www.cna.com.tw/news/ahel/202612190057.aspx",
-        "published": "2026-12-19",
-        "source": "中央社・生活"
       },
       {
         "title": "桃園2處社區心理衛生中心同步啟用 王副市長：全市增至7處持續完善心理健康服務網 - 桃園市政府新聞處",
