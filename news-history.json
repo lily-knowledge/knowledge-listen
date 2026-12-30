@@ -3908,128 +3908,219 @@
   "2026-12-30": {
     "invest": [
       {
-        "title": "國人 ETF 持有率冠全球 - 經濟日報",
-        "summary": "請點選原文連結閱讀完整報導。",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wQXdHRzRSd0kwTHhqa2MtSkdrUDNCVGZTdzdZOFpfcHNBQl9wMkdFM0syMTJQVFRIQ2N3UlprSV8wVG5fRlA4aklxREo0b0JjcEY4WGUzcExZUdIBX0FVX3lxTE85bEVtcEpmMEVoTUR3Tks4MXdnMENzSnBRVVZKNC1MMkh2aFBkckZYeEVVUmg5TDhOQnprbTVzeHd2ci0xLXVPZE1ia0tGTGZ5UE8tVE9EVWdkY1kzaVRj?oc=5",
+        "title": "義隆電葉儀皓涉商業會計法案　檢方建議處緩刑或免刑",
+        "summary": "（中央社記者張建中新竹30日電）觸控晶片廠義隆電今天公告，董事長葉儀皓於民國107年至108年間因商業會計法案件，經台灣新竹地方檢察署偵結起訴，並建議量處緩刑或免刑的宣告。義隆電表示，案件尚待法院審理，公司將配合法院審理。",
+        "url": "https://www.cna.com.tw/news/afe/202612300040.aspx",
+        "published": "2026-12-30",
+        "source": "中央社・產經證券",
+        "explanation": "觸控晶片廠義隆電公告，董事長葉儀皓涉及民國107年至108年間的商業會計法案件，已經由台灣新竹地方檢察署偵查終結並提起公訴。依公司公告，檢方建議法院量處緩刑或免刑；不過，案件目前仍在司法程序中，最終結果須待法院審理與判決。義隆電表示，將配合法院後續審理。\n\n商業會計法主要規範企業帳簿、憑證與財務報表等會計處理，目的在於確保公司財務資訊的真實性與可查核性。這類案件進入起訴階段，代表檢方已完成偵查並認為有交由法院審判的必要，但不等同於法院已認定被告有罪。檢方建議緩刑或免刑，也只是對量刑方向的意見，法院仍會依證據、法律適用與個案情節作出獨立判斷。\n\n對市場而言，後續可關注法院審理進度，以及公司是否進一步說明案件涉及的具體事項、對營運與內控的影響。目前中央社報導與公司公告僅指出案件發生於107年至108年間，未揭露相關會計處理內容、涉案金額或是否牽涉公司財報。因此，外界不宜自行推測對義隆電財務表現或經營決策的實際影響，仍應以法院裁判與公司正式資訊為準。",
+        "explanation_date": "2026-12-30"
+      },
+      {
+        "title": "美車市迎歷史性轉折 日韓3大廠美國銷量預料首超底特律3巨頭",
+        "summary": "（中央社記者張欣瑜舊金山29日專電）美國汽車市場競爭格局正出現歷史性變化。華盛頓郵報今天引述美國汽車市場研究機構預測指出，日本豐田、本田及韓國現代汽車集團今年在美國的新車銷量總和，預料將首度超越底特律3大車廠通用、福特及斯特蘭蒂斯。",
+        "url": "https://www.cna.com.tw/news/aopl/202612300034.aspx",
+        "published": "2026-12-30",
+        "source": "中央社・產經證券"
+      },
+      {
+        "title": "新台幣開盤貶0.7分　為33.032元",
+        "summary": "（中央社台北30日電）台北外匯市場新台幣兌美元匯率今天以33.032元開盤，貶0.7分。",
+        "url": "https://www.cna.com.tw/news/afe/202612300030.aspx",
+        "published": "2026-12-30",
+        "source": "中央社・產經證券"
+      },
+      {
+        "title": "台股早盤跌逾370點回測38400點　台積電跌10元",
+        "summary": "（中央社記者吳家豪台北30日電）美股主要指數收黑，台指期夜盤下跌370點，台股今天開低下跌超過370點，早盤最低觸及38403.86點，電子、金融與傳產類股同步走弱，部分資金流向矽晶圓族群。",
+        "url": "https://www.cna.com.tw/news/afe/202612300029.aspx",
+        "published": "2026-12-30",
+        "source": "中央社・產經證券"
+      },
+      {
+        "title": "台股開盤跌55.89點",
+        "summary": "（中央社台北30日電）台北股市今天開盤跌55.89點，加權股價指數為38718.55點，成交金額新台幣40.06億元。1151230",
+        "url": "https://www.cna.com.tw/news/afe/202612300025.aspx",
+        "published": "2026-12-30",
+        "source": "中央社・產經證券"
+      },
+      {
+        "title": "越南加密貨幣揮別灰色地帶 發首張交易所牌照引外資",
+        "summary": "（中央社記者曾婷瑄河內29日專電）越南財政部24日頒發首張加密資產交易平台牌照予SCEX，宣告這座年交易額突破千億美元的東南亞第二大加密市場，正式揮別灰色地帶邁向合規監管，不僅納管近兩成持幣人口，更為傳統銀行及國際巨頭鋪平進場之路。",
+        "url": "https://www.cna.com.tw/news/aopl/202612300022.aspx",
+        "published": "2026-12-30",
+        "source": "中央社・產經證券"
+      },
+      {
+        "title": "譚敦慈自稱「理財小白」！投資全曝光分析師看完卻大讚：完全沒問題- 財經 - 中時新聞網",
+        "summary": "譚敦慈自稱「理財小白」！投資全曝光分析師看完卻大讚：完全沒問題- 財經    中時新聞網",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAwRnBCRGxHaXc1S0k4eUphM2RYU2pMbEtqaVJYN1VNNHIteXJyOGRaZ1d5UzhxUXJZOW9MaVZNZWxIM2UtbmRnRW9UbFZueXRMenNGQ3Jrb0g4M2tFVnhtRzkyZllYeXAxT3NWYjVR?oc=5",
+        "published": "2026-12-30",
+        "source": "Google 新聞"
+      },
+      {
+        "title": "美11月商品貿易逆差擴大至1627億美元　年增將近1倍",
+        "summary": "（中央社華盛頓29日綜合外電報導）美國人口調查與統計局（U.S. Census Bureau）28日公布初步數據指出，11月商品貿易赤字攀升8.7%至1627億美元，主要因商品進口增加及出口下滑，導致貿易逆差進一步擴大。",
+        "url": "https://www.cna.com.tw/news/aopl/202612300019.aspx",
+        "published": "2026-12-30",
+        "source": "中央社・產經證券"
+      },
+      {
+        "title": "美股收黑台指期夜盤挫370點　法人：台股留意年線反壓",
+        "summary": "（中央社記者吳家豪台北30日電）美國空襲古巴引發外界擔心美國高額軍事支出和債務問題，美國公債殖利率攀升，美股主要指數收黑，台指期夜盤下跌370點。投顧法人表示，台股反彈量能低於近5日平均水準，須留意上檔面臨年線約40595點反壓。",
+        "url": "https://www.cna.com.tw/news/afe/202612300017.aspx",
+        "published": "2026-12-30",
+        "source": "中央社・產經證券"
+      },
+      {
+        "title": "德國多家金融機構耶誕遭駭　歐洲央行年度資安通報翻倍",
+        "summary": "（中央社記者林尚縈柏林29日專電）德國多家金融機構耶誕節前後遭網路攻擊，部分民眾一度無法刷卡消費，假期結束後仍有金融服務尚未恢復。歐洲中央銀行指出，人工智慧（AI）技術發展是駭客攻擊日益頻繁的原因之一，今年接獲銀行通報的網路資安事件較去年增加一倍。",
+        "url": "https://www.cna.com.tw/news/aopl/202612300015.aspx",
+        "published": "2026-12-30",
+        "source": "中央社・產經證券"
+      },
+      {
+        "title": "聯準會公布會議紀要前夕　美債殖利率攀升美股收低",
+        "summary": "（中央社紐約29日綜合外電報導）美國聯準會（Fed）預計台北時間31日凌晨3時公布12月會議紀要前夕，美國空襲古巴引發外界擔心美國高額軍事支出和債務問題，美國公債殖利率攀升，美股主要指數今天收黑。",
+        "url": "https://www.cna.com.tw/news/afe/202612300013.aspx",
+        "published": "2026-12-30",
+        "source": "中央社・產經證券"
+      },
+      {
+        "title": "荷莫茲海峽能源運輸仍強勁　國際油價收低",
+        "summary": "（中央社紐約29日綜合外電報導）儘管荷莫茲海峽（Strait of Hormuz）近來頻傳船隻遇襲，但航經該水道的能源運輸動依然強勁，國際油價今天收低。",
+        "url": "https://www.cna.com.tw/news/afe/202612300011.aspx",
+        "published": "2026-12-30",
+        "source": "中央社・產經證券"
+      },
+      {
+        "title": "定期定額加碼十強台股基金包辦- 投資理財- 工商時報 - 中時新聞網",
+        "summary": "定期定額加碼十強台股基金包辦- 投資理財- 工商時報    中時新聞網",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1pMXBlVzFOaEhKLWV4X05pM0E0cEVlaVh0YXRPRVVzdWxkbUsxZjFNM0tmSU5KSGhJLXBpMDRMcENoUzNKMWgzMVprWll6bkdQeGZKUk8xeTkteDFlRWliY0VnQkZOejBBdFhN?oc=5",
         "published": "2026-12-29",
         "source": "Google 新聞"
       },
       {
-        "title": "國泰金2027年徵才聚焦3領域　儲備幹部招76人",
-        "summary": "（中央社記者蘇思云台北29日電）國泰金今天宣布啟動2027年度徵才計畫，因應AI加速金融服務創新、金融治理專業需求提升，以及集團資產管理事業持續拓展，2027年將聚焦數位科技、營運企劃及資產管理3大專業領域，儲備幹部（MA）計畫預計招76人。",
-        "url": "https://www.cna.com.tw/news/afe/202612290339.aspx",
+        "title": "AI長線看俏台股聚焦基本面- 投資理財- 工商時報 - 中時新聞網",
+        "summary": "AI長線看俏台股聚焦基本面- 投資理財- 工商時報    中時新聞網",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE52ZVJ2cDlHNUk2TW94bTlhOVRHU1huXzRrLTMtVmpJdl9PcjItMlZweGxkV2RBWHEyNkN3OE1rd0VGOGtaV3Z4OGZEWWVGam9hckhZSDY1UUt3ZTBvUXNoU0JIWlhOZXhQdkEw?oc=5",
         "published": "2026-12-29",
+        "source": "Google 新聞"
+      },
+      {
+        "title": "民主黨擬加強AI審查　馬斯克等科技大咖明年2/9赴眾院作證",
+        "summary": "（中央社華盛頓29日綜合外電報導）馬斯克（Elon Musk）在內5位美國主要人工智慧（AI）公司執行長，預計明年2月9日赴眾議院作證。這將顯示即將掌握國會多數席次的民主黨，打算以多強硬的態度監管該產業。",
+        "url": "https://www.cna.com.tw/news/aopl/202612300007.aspx",
+        "published": "2026-12-30",
         "source": "中央社・產經證券"
       },
       {
-        "title": "新台幣保單動能強　壽險前10月外幣保單占比8年新低",
-        "summary": "（中央社記者蘇思云台北29日電）金管會統計顯示，壽險業2026年截至10月底外幣保單新契約保費收入折合約新台幣4515.98億元，年增33%。不過，新台幣保單今年銷售動能旺，外幣保單前10月新契約保費收入占整體新契約保費收入比率為35.04%，創2019年以來同期新低。",
-        "url": "https://www.cna.com.tw/news/afe/202612290338.aspx",
-        "published": "2026-12-29",
+        "title": "投資人關注古巴局勢發展　歐股收盤走勢不一",
+        "summary": "（中央社倫敦29日綜合外電報導）投資人持續注意美國28日空襲古巴首都哈瓦那軍事設施後的局勢演變，歐洲股市主要指數在跨年假期前夕交易冷清，今天收盤互有漲跌。",
+        "url": "https://www.cna.com.tw/news/afe/202612300004.aspx",
+        "published": "2026-12-30",
         "source": "中央社・產經證券"
-      },
-      {
-        "title": "趨勢科技：連假資安風險升高　企業預防性下架服務成選項",
-        "summary": "（中央社記者趙敏雅台北29日電）隨著元旦及春節等連續假期即將到來，趨勢科技台灣暨香港區總經理洪偉淦今天表示，駭客攻擊及重大漏洞公布不因假期而停歇，企業可評估適合預防性下架的服務，降低資安風險；金融等高度監管產業，不敢貿然暫停服務，建議主管機關適度授權，讓業者能依自身營運需求決定。",
-        "url": "https://www.cna.com.tw/news/afe/202612290336.aspx",
-        "published": "2026-12-29",
-        "source": "中央社・產經證券"
-      },
-      {
-        "title": "防不肖行員跨機構流動　銀行業管理指引拚明年1月底上路",
-        "summary": "（中央社記者蘇思云台北29日電）銀行公會於12月24日討論「銀行業行為與文化管理指引」，後續將報金管會。金管會表示，指引涵蓋4大面向，希望銀行招募人才時就要考慮其誠信操守，避免不當行為人員繼續跨機構流動，目標2027年1月底前備查讓各銀行實施。",
-        "url": "https://www.cna.com.tw/news/afe/202612290332.aspx",
-        "published": "2026-12-29",
-        "source": "中央社・產經證券"
-      },
-      {
-        "title": "今彩539第115314期　頭獎槓龜",
-        "summary": "（中央社台北29日電）今彩539第115314期開獎，中獎號碼27、16、11、10、14；派彩結果，頭獎槓龜。",
-        "url": "https://www.cna.com.tw/news/ahel/202612290331.aspx",
-        "published": "2026-12-29",
-        "source": "中央社・產經證券"
-      },
-      {
-        "title": "大樂透第115118期　頭獎槓龜",
-        "summary": "（中央社台北29日電）大樂透第115118期今晚開獎。中獎號碼為47、06、48、14、11、37，特別號04；派彩結果，頭獎、貳獎都槓龜。",
-        "url": "https://www.cna.com.tw/news/ahel/202612290330.aspx",
-        "published": "2026-12-29",
-        "source": "中央社・產經證券"
-      },
-      {
-        "title": "2026半導體股走勢如雲霄飛車　創網路泡沫破裂以來最動盪一年",
-        "summary": "（中央社紐約29日綜合外電報導）根據全球資本市場研究機構The Kobeissi Letter（TKL）彙整的數據，美國費城半導體指數今年單日漲跌幅至少達5%的交易日有33天，不但創2002年網路泡沫破裂以來新高，同時也是去年總數的3倍以上。",
-        "url": "https://www.cna.com.tw/news/aopl/202612290328.aspx",
-        "published": "2026-12-29",
-        "source": "中央社・產經證券"
-      },
-      {
-        "title": "維護股東權益　凱基金董事會決議申請廢止現增案",
-        "summary": "（中央社記者蘇思云台北29日電）凱基金今天董事會決議向金管會申請廢止原規劃發行7.2億股普通股的現金增資案。本案9月30日董事會通過，並在11月3日經金管會申報生效，不過，考量近期資本市場劇烈變化，籌資環境有所變動，為維護全體股東權益，審慎評估後決議申請廢止。",
-        "url": "https://www.cna.com.tw/news/afe/202612290327.aspx",
-        "published": "2026-12-29",
-        "source": "中央社・產經證券"
-      },
-      {
-        "title": "特斯拉車門把手設計恐使人受困　美擴大調查370萬輛車",
-        "summary": "（中央社舊金山28日綜合外電報導）隨著全球監管機關日益嚴格審視隱藏式電子車門把手設計，因為這類設計可能導致車內人員受困，美國汽車安全監管機構已將特斯拉車門把手調查範圍擴大至370萬輛車，增加特斯拉召回車輛的可能性。",
-        "url": "https://www.cna.com.tw/news/aopl/202612290326.aspx",
-        "published": "2026-12-29",
-        "source": "中央社・產經證券"
-      },
-      {
-        "title": "壽險全資子公司投資公建　金管會擬鬆綁免逐案審查",
-        "summary": "（中央社記者蘇思云台北29日電）金管會今天表示，預計新增保險相關事業範疇，未來保險業另設置一家100%子公司直接投資公建與社會福利事業，可依照公司治理原則進行內部審核，投資案將不用逐案報金管會審查，可加快投資程序，預計2027年1月間實施。",
-        "url": "https://www.cna.com.tw/news/afe/202612290324.aspx",
-        "published": "2026-12-29",
-        "source": "中央社・產經證券"
-      },
-      {
-        "title": "印尼開發巴布亞西米　拓展食品及能源用途",
-        "summary": "（中央社記者羅薇佳雅加達29日專電）印尼政府計劃開發巴布亞地區（Papua）的西米產業，除加工製成食品，也研議將西米作為生質乙醇原料，配合20%生質乙醇汽油（E20）政策，拓展西米在食品及能源領域的應用。",
-        "url": "https://www.cna.com.tw/news/afe/202612290322.aspx",
-        "published": "2026-12-29",
-        "source": "中央社・產經證券"
-      },
-      {
-        "title": "00406A傳配息延遲入帳　合庫銀：29日可全數完成",
-        "summary": "（中央社記者蘇思云台北29日電）主動中信台灣收益（00406A）本期收益分配原訂29日發放，不過傳出有所延遲。保管銀行合庫銀表示，因股利發放資料量較前一個月成長逾5成，系統處理速度較慢，導致撥付作業未能循例在今天上午全數入帳，預計今天可全數完成入帳作業。",
-        "url": "https://www.cna.com.tw/news/afe/202612290318.aspx",
-        "published": "2026-12-29",
-        "source": "中央社・產經證券"
-      },
-      {
-        "title": "昇陽半導體董事會核准20.95億元預算　購置生產設備",
-        "summary": "（中央社記者張建中新竹29日電）再生晶圓廠昇陽半導體董事會今天核准2027年資本支出預算，預計投資金額新台幣20.95億元，將主要用以購置生產設備。",
-        "url": "https://www.cna.com.tw/news/afe/202612290317.aspx",
-        "published": "2026-12-29",
-        "source": "中央社・產經證券"
-      },
-      {
-        "title": "大樂透第115118期開獎",
-        "summary": "（中央社台北29日電）大樂透第115118期今晚開獎。中獎號碼為47、06、48、14、11、37，特別號04。",
-        "url": "https://www.cna.com.tw/news/ahel/202612290313.aspx",
-        "published": "2026-12-29",
-        "source": "中央社・產經證券"
-      },
-      {
-        "title": "今彩539第115314期開獎",
-        "summary": "（中央社台北29日電）今彩539第115314期開獎，中獎號碼27、16、11、10、14。3星彩中獎號碼108，4星彩中獎號碼0412。",
-        "url": "https://www.cna.com.tw/news/ahel/202612290312.aspx",
-        "published": "2026-12-29",
-        "source": "中央社・產經證券"
-      },
-      {
-        "title": "台股盤中漲逾800點　PCB與CPO股走強",
-        "summary": "（中央社記者何秀玲台北29日電）台股今天開高震盪走高，盤中最高來到38724.18點，上漲853.84點。權王台積電上漲20元，聯發科漲逾5%、台達電漲近5%，印刷電路板（PCB）及共同封裝光學（CPO）概念股走強，櫃買指數上漲逾3%。",
-        "url": "https://www.cna.com.tw/news/afe/202612290051.aspx",
-        "published": "2026-12-29",
-        "source": "中央社・產經證券",
-        "explanation": "中央社報導，台股今天開高後震盪走高，盤中最高來到38724.18點，較前一交易日上漲853.84點。大型權值股是主要支撐，台積電上漲20元，聯發科漲幅超過5%，台達電也接近5%。不只集中市場表現強勢，櫃買指數上漲超過3%，顯示中小型股買氣也相當活躍；族群方面，PCB，也就是印刷電路板，以及CPO共同封裝光學概念股成為盤面焦點。\n\n從市場結構來看，台積電、聯發科與台達電在台股指數中占有較高權重，股價上揚通常會明顯推升加權指數。PCB則是電子產品與伺服器的重要基礎零組件，隨著高效能運算、人工智慧伺服器對高速傳輸與高密度電路需求增加，市場往往會關注相關供應鏈的接單與擴產進度。CPO則是把光學元件與運算晶片更緊密整合的技術方向，目標是改善高速資料傳輸時的功耗與訊號傳遞問題，因此常被視為AI資料中心升級題材的一環。\n\n不過，這則報導提供的是盤中資訊，最高點與個股漲幅未必等同終場結果，後續仍要觀察收盤表現、成交量能，以及法人籌碼變化。報導也未說明本波上漲是否由單一消息、國際股市走勢或資金回流所帶動，因此不宜直接把盤中強勢解讀為趨勢已經確立。對PCB與CPO族群而言，實際基本面仍需回到公司營收、客戶需求、產品驗證與獲利能力等資料確認；目前可確定的是，資金在盤中明顯聚焦這些與AI及高速運算相關的題材。",
-        "explanation_date": "2026-12-29"
       }
     ],
     "world": [
+      {
+        "title": "川普社群貼文付費搶先看　法官裁定恐侵犯媒體憲法權利",
+        "summary": "（中央社威明頓29日綜合外電報導）美國聯邦法官裁決，川普透過自家社群平台「真實社群」向付費用戶提供總統貼文搶先瀏覽服務，可能侵犯媒體的憲法權利。這項每月最高收費10萬美元服務，涉及政府資訊公平取得及言論自由等爭議。",
+        "url": "https://www.cna.com.tw/news/aopl/202612300038.aspx",
+        "published": "2026-12-30",
+        "source": "中央社・國際焦點"
+      },
+      {
+        "title": "美空襲古巴引發國際譴責　英法罕見與華府立場分歧",
+        "summary": "（中央社紐約聯合國總部29日綜合外電報導）美國空襲古巴首都哈瓦那，引發國際社會關切與譴責，英國和法國在聯合國安全理事會召開的緊急會議上拒絕支持美軍行動，凸顯跨大西洋盟邦關係面臨新的緊張局勢。",
+        "url": "https://www.cna.com.tw/news/aopl/202612300037.aspx",
+        "published": "2026-12-30",
+        "source": "中央社・國際焦點"
+      },
+      {
+        "title": "美車市迎歷史性轉折 日韓3大廠美國銷量預料首超底特律3巨頭",
+        "summary": "（中央社記者張欣瑜舊金山29日專電）美國汽車市場競爭格局正出現歷史性變化。華盛頓郵報今天引述美國汽車市場研究機構預測指出，日本豐田、本田及韓國現代汽車集團今年在美國的新車銷量總和，預料將首度超越底特律3大車廠通用、福特及斯特蘭蒂斯。",
+        "url": "https://www.cna.com.tw/news/aopl/202612300034.aspx",
+        "published": "2026-12-30",
+        "source": "中央社・國際焦點"
+      },
+      {
+        "title": "盧比歐傳與卡斯楚孫「小勞爾」通話　美方仍盼與古巴協議",
+        "summary": "（中央社華盛頓29日綜合外電報導）美國國務卿盧比歐（Marco Rubio）在美軍打擊古巴後，據傳昨天與卡斯楚孫「小勞爾」通話，強調美國仍盼與古巴達成協議，推動哈瓦那走向民主，軍事行動係出於國安考量。",
+        "url": "https://www.cna.com.tw/news/aopl/202612300033.aspx",
+        "published": "2026-12-30",
+        "source": "中央社・國際焦點"
+      },
+      {
+        "title": "越南加密貨幣揮別灰色地帶 發首張交易所牌照引外資",
+        "summary": "（中央社記者曾婷瑄河內29日專電）越南財政部24日頒發首張加密資產交易平台牌照予SCEX，宣告這座年交易額突破千億美元的東南亞第二大加密市場，正式揮別灰色地帶邁向合規監管，不僅納管近兩成持幣人口，更為傳統銀行及國際巨頭鋪平進場之路。",
+        "url": "https://www.cna.com.tw/news/aopl/202612300022.aspx",
+        "published": "2026-12-30",
+        "source": "中央社・國際焦點"
+      },
+      {
+        "title": "兩架F-16土桑機場滑行相撞　美FAA調查",
+        "summary": "（中央社華盛頓29日綜合外電報導）美國聯邦航空總署（FAA）發言人表示，亞利桑那州土桑國際機場（Tucson International Airport）當地時間今天中午12時55分左右發生兩架F-16戰機滑行相撞事件。",
+        "url": "https://www.cna.com.tw/news/aopl/202612300021.aspx",
+        "published": "2026-12-30",
+        "source": "中央社・國際焦點"
+      },
+      {
+        "title": "美亞利桑那2架F-16停機坪相撞起火　黑煙竄天[影]",
+        "summary": "（中央社土桑29日綜合外電報導）美國亞利桑那州土桑國際機場當地時間29日下午發生軍機事故，2架F-16戰機在停機坪相撞後起火。現場影片拍到大量黑煙竄升空中，目前尚未公布涉及這起事件的飛行員隸屬哪些單位。",
+        "url": "https://www.cna.com.tw/news/aopl/202612300020.aspx",
+        "published": "2026-12-30",
+        "source": "中央社・國際焦點"
+      },
+      {
+        "title": "美11月商品貿易逆差擴大至1627億美元　年增將近1倍",
+        "summary": "（中央社華盛頓29日綜合外電報導）美國人口調查與統計局（U.S. Census Bureau）28日公布初步數據指出，11月商品貿易赤字攀升8.7%至1627億美元，主要因商品進口增加及出口下滑，導致貿易逆差進一步擴大。",
+        "url": "https://www.cna.com.tw/news/aopl/202612300019.aspx",
+        "published": "2026-12-30",
+        "source": "中央社・國際焦點"
+      },
+      {
+        "title": "金正恩譴責美國攻擊古巴　但表示與川普私交仍佳",
+        "summary": "（中央社首爾30日綜合外電報導）北韓中央通信社（KCNA）今天報導，領導人金正恩譴責美國攻擊古巴，說此舉是對主權最嚴重的侵犯，但他同時表示，與美國總統川普（Donald Trump）的私交仍「極佳」。",
+        "url": "https://www.cna.com.tw/news/aopl/202612300016.aspx",
+        "published": "2026-12-30",
+        "source": "中央社・國際焦點"
+      },
+      {
+        "title": "德國多家金融機構耶誕遭駭　歐洲央行年度資安通報翻倍",
+        "summary": "（中央社記者林尚縈柏林29日專電）德國多家金融機構耶誕節前後遭網路攻擊，部分民眾一度無法刷卡消費，假期結束後仍有金融服務尚未恢復。歐洲中央銀行指出，人工智慧（AI）技術發展是駭客攻擊日益頻繁的原因之一，今年接獲銀行通報的網路資安事件較去年增加一倍。",
+        "url": "https://www.cna.com.tw/news/aopl/202612300015.aspx",
+        "published": "2026-12-30",
+        "source": "中央社・國際焦點"
+      },
+      {
+        "title": "烏克蘭與多國達協議　將取得新型防空攔截飛彈",
+        "summary": "（中央社基輔29日綜合外電報導）烏克蘭國際傳真社（Interfax-Ukraine）報導，烏克蘭外交部長西比哈（Andrii Sybiha）今天表示，烏克蘭已與多國就供應新型防空攔截飛彈達成協議。",
+        "url": "https://www.cna.com.tw/news/aopl/202612300014.aspx",
+        "published": "2026-12-30",
+        "source": "中央社・國際焦點"
+      },
+      {
+        "title": "美軍空襲古巴　聯合國召開緊急會議、美大使提解除禁運4要求",
+        "summary": "（中央社記者侯姿瑩華盛頓29日專電）美國對古巴發動打擊後，聯合國安全理事會今天召開緊急會議。美國駐聯合國大使瓦爾茲在會議上為美軍攻擊辯護，並提到古巴當局必須滿足4項條件，包括承諾舉行自由且公正的選舉，才能結束美國長期以來的貿易禁運。",
+        "url": "https://www.cna.com.tw/news/aopl/202612300010.aspx",
+        "published": "2026-12-30",
+        "source": "中央社・國際焦點"
+      },
+      {
+        "title": "民主黨擬加強AI審查　馬斯克等科技大咖明年2/9赴眾院作證",
+        "summary": "（中央社華盛頓29日綜合外電報導）馬斯克（Elon Musk）在內5位美國主要人工智慧（AI）公司執行長，預計明年2月9日赴眾議院作證。這將顯示即將掌握國會多數席次的民主黨，打算以多強硬的態度監管該產業。",
+        "url": "https://www.cna.com.tw/news/aopl/202612300007.aspx",
+        "published": "2026-12-30",
+        "source": "中央社・國際焦點"
+      },
+      {
+        "title": "美國空襲古巴　基輔憂轉移注意力、削弱國際援烏力道",
+        "summary": "（中央社基輔29日綜合外電報導）美國28日空襲古巴首都哈瓦那軍事設施後，烏克蘭外交部長西比哈（Andriy Sybiga）擔心此舉可能轉移外界對俄羅斯入侵烏克蘭的注意力，甚至使國際社會縮減對基輔的援助力道。",
+        "url": "https://www.cna.com.tw/news/aopl/202612300005.aspx",
+        "published": "2026-12-30",
+        "source": "中央社・國際焦點"
+      },
       {
         "title": "美國攻擊古巴　聯合國秘書長籲停止軍事行動",
         "summary": "（中央社紐約聯合國總部29日綜合外電報導）美國對古巴發動打擊後，聯合國秘書長古特瑞斯（Antonio Guterres）今天在安全理事會緊急會議上發言，呼籲停止對古巴的任何進一步軍事衝突。",
@@ -4042,104 +4133,6 @@
         "summary": "（中央社記者侯姿瑩華盛頓29日專電）美國總統川普今天表示，在華府先前斡旋俄羅斯和烏克蘭達成的協議中，最後1400名戰俘將於12月30日、31日在白俄羅斯進行交換，俄烏各釋放700人。他也說，期盼俄烏遵守雙方在新年假期停火的承諾，美國將持續推動俄烏達成持久和平。",
         "url": "https://www.cna.com.tw/news/aopl/202612300002.aspx",
         "published": "2026-12-30",
-        "source": "中央社・國際焦點"
-      },
-      {
-        "title": "澤倫斯基示警：俄擬在新年停火前發動大規模攻擊",
-        "summary": "（中央社基輔29日綜合外電報導）烏克蘭總統澤倫斯基今天警告，在俄烏新年停火於明天晚間生效前，俄羅斯正計劃對烏克蘭發動大規模飛彈攻擊，情況類似耶誕停火前長達24小時的攻擊行動。",
-        "url": "https://www.cna.com.tw/news/aopl/202612290348.aspx",
-        "published": "2026-12-29",
-        "source": "中央社・國際焦點"
-      },
-      {
-        "title": "川普下令攻擊古巴　前MAGA大將：破壞共和黨2028年選情",
-        "summary": "（中央社華盛頓29日綜合外電報導）對於美國總統川普下令攻擊古巴，曾是「讓美國再次偉大」（MAGA）陣營忠實支持者的前共和黨籍聯邦眾議員葛林表示，川普破壞了共和黨在2028年大選的勝選前景。",
-        "url": "https://www.cna.com.tw/news/aopl/202612290345.aspx",
-        "published": "2026-12-29",
-        "source": "中央社・國際焦點"
-      },
-      {
-        "title": "英相柏南遭跨黨派施壓後　稱英國無法支持美國打擊古巴",
-        "summary": "（中央社倫敦29日綜合外電報導）在43名英國國會議員要求政府譴責美國對古巴的打擊行動後，英國首相柏南今天表示，英國未看到任何足以證明美國對古巴採取軍事行動具有正當性的證據，因此無法支持這次攻擊。",
-        "url": "https://www.cna.com.tw/news/aopl/202612290344.aspx",
-        "published": "2026-12-29",
-        "source": "中央社・國際焦點"
-      },
-      {
-        "title": "王毅譴責美襲古巴同時讚中美關係　歐媒關注北京立場",
-        "summary": "（中央社台北29日電）中國外交部長王毅今天譴責美國任意對古巴動武，但同時說今年是中美關係史上「歷史性、標誌性」的年分。英、德、法媒體都在報導中關注北京立場，認為中國既譴責動武，也穩住對美關係。",
-        "url": "https://www.cna.com.tw/news/aopl/202612290343.aspx",
-        "published": "2026-12-29",
-        "source": "中央社・國際焦點"
-      },
-      {
-        "title": "大馬民間團體集會聲援古巴　外交部譴責美國軍事攻擊",
-        "summary": "（中央社記者黃自強吉隆坡29日專電）美國總統川普昨天下令對古巴發動精準打擊，馬來西亞民間團體今晚在吉隆坡美國大使館前舉行抗議集會，民眾高舉抗議標語，聲援古巴。大馬外交部稍早也發布聲明譴責美國違反國際法。",
-        "url": "https://www.cna.com.tw/news/aopl/202612290340.aspx",
-        "published": "2026-12-29",
-        "source": "中央社・國際焦點"
-      },
-      {
-        "title": "從農民、K型經濟到Lisa　亞洲今年遭遇好壞排行榜",
-        "summary": "（中央社新加坡29日綜合外電報導）回顧2026年亞洲情勢，幾家歡樂幾家愁。在美中關係趨穩下，若干國家經濟等級獲調升，堅韌軟實力成文化和經濟亮點；但消費者飽受通貨膨脹打擊，企業則苦於關稅與供應鏈中斷。",
-        "url": "https://www.cna.com.tw/news/aopl/202612290337.aspx",
-        "published": "2026-12-29",
-        "source": "中央社・國際焦點"
-      },
-      {
-        "title": "美軍空中加油機仍在古巴附近　空襲後軍事威脅未歇",
-        "summary": "（中央社哈瓦那29日綜合外電報導）美軍空襲哈瓦那港後，美國總統川普揚言要讓古巴共產黨領導人屈從於他的意志。美軍飛機今天仍部署在古巴附近，古巴持續籠罩在美國可能再度採取軍事行動的威脅下。",
-        "url": "https://www.cna.com.tw/news/aopl/202612290333.aspx",
-        "published": "2026-12-29",
-        "source": "中央社・國際焦點"
-      },
-      {
-        "title": "2026半導體股走勢如雲霄飛車　創網路泡沫破裂以來最動盪一年",
-        "summary": "（中央社紐約29日綜合外電報導）根據全球資本市場研究機構The Kobeissi Letter（TKL）彙整的數據，美國費城半導體指數今年單日漲跌幅至少達5%的交易日有33天，不但創2002年網路泡沫破裂以來新高，同時也是去年總數的3倍以上。",
-        "url": "https://www.cna.com.tw/news/aopl/202612290328.aspx",
-        "published": "2026-12-29",
-        "source": "中央社・國際焦點"
-      },
-      {
-        "title": "特斯拉車門把手設計恐使人受困　美擴大調查370萬輛車",
-        "summary": "（中央社舊金山28日綜合外電報導）隨著全球監管機關日益嚴格審視隱藏式電子車門把手設計，因為這類設計可能導致車內人員受困，美國汽車安全監管機構已將特斯拉車門把手調查範圍擴大至370萬輛車，增加特斯拉召回車輛的可能性。",
-        "url": "https://www.cna.com.tw/news/aopl/202612290326.aspx",
-        "published": "2026-12-29",
-        "source": "中央社・國際焦點"
-      },
-      {
-        "title": "教宗良十四世寓所迎新成員　6個月大鬆獅犬毛茸茸超吸睛",
-        "summary": "（中央社梵蒂岡29日綜合外電報導）梵蒂岡今天宣布，羅馬天主教教宗良十四世（Pope Leo XIV）已迎接一隻6個月大的鬆獅犬入住寓所，但強調牠並非教宗的私人寵物。",
-        "url": "https://www.cna.com.tw/news/aopl/202612290325.aspx",
-        "published": "2026-12-29",
-        "source": "中央社・國際焦點"
-      },
-      {
-        "title": "古巴前總統勞爾卡斯楚傳指示家人　若美軍欲活捉便殺死他",
-        "summary": "（中央社哈瓦那29日綜合外電報導）英國「每日電訊報」報導，古巴前總統勞爾．卡斯楚（Raul Castro）已指示家人，若美軍入侵古巴並試圖活捉他，就將他殺死，以免他落入美軍手中。",
-        "url": "https://www.cna.com.tw/news/aopl/202612290321.aspx",
-        "published": "2026-12-29",
-        "source": "中央社・國際焦點"
-      },
-      {
-        "title": "美軍空襲後　古巴知名異議人士遭拘留",
-        "summary": "（中央社哈瓦那29日綜合外電報導）古巴知名異議人士奎斯塔（Manuel Cuesta）所屬團體今天表示，在美軍空襲古巴首都哈瓦那的軍事設施後，古巴當局已拘留奎斯塔。",
-        "url": "https://www.cna.com.tw/news/aopl/202612290320.aspx",
-        "published": "2026-12-29",
-        "source": "中央社・國際焦點"
-      },
-      {
-        "title": "美軍空襲古巴哈瓦那港　衛星影像曝至少兩棟建築物被毀",
-        "summary": "（中央社巴黎29日綜合外電報導）法新社今天分析「星球實驗室公司」（Planet Labs）的衛星影像發現，美軍空襲古巴後，古巴首都哈瓦那的港口至少有兩棟建築物局部或完全被摧毀，另有其他建築受損。",
-        "url": "https://www.cna.com.tw/news/aopl/202612290316.aspx",
-        "published": "2026-12-29",
-        "source": "中央社・國際焦點"
-      },
-      {
-        "title": "美軍空襲古巴哈瓦那　新加坡深表關切籲和平對話",
-        "summary": "（中央社記者吳昇鴻新加坡29日專電）美國總統川普下令空襲古巴。新加坡外交部今天發表聲明表達關切，並敦促各方保持克制，避免軍事衝突進一步升級，呼籲透過對話與和平方式解決分歧。",
-        "url": "https://www.cna.com.tw/news/aopl/202612290310.aspx",
-        "published": "2026-12-29",
         "source": "中央社・國際焦點"
       }
     ],
@@ -4180,6 +4173,20 @@
         "source": "中央通訊社"
       },
       {
+        "title": "花蓮縣府人事處交接典禮圓滿完成 游淑貞肯定吳賢惠貢獻、勉勵林美秀精進服務 - 台灣新聞雲報",
+        "summary": "花蓮縣府人事處交接典禮圓滿完成 游淑貞肯定吳賢惠貢獻、勉勵林美秀精進服務    台灣新聞雲報",
+        "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9SU2VMdDRaSkxZa19LTldmbXFBc214V1lFZjgzWGpyUk43WW9IT2ZDbjBCd3RQSDZteWwyeC1TQ09Ecml4aGc?oc=5",
+        "published": "2026-12-29",
+        "source": "Google 新聞"
+      },
+      {
+        "title": "花蓮縣北區公教退休人員協會召開會員大會縣長游淑貞感謝前輩奉獻、調升旅遊補助打造樂活環境 - 台灣新聞雲報",
+        "summary": "花蓮縣北區公教退休人員協會召開會員大會縣長游淑貞感謝前輩奉獻、調升旅遊補助打造樂活環境    台灣新聞雲報",
+        "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBmYW1keDItaDRaVmliaTROZzJHUHJKa1J0eE1EQzdqdjQyb3BtNm9kbFk2aWVoOGxYSW5wUXJ0Vndnb2E3cnc?oc=5",
+        "published": "2026-12-29",
+        "source": "Google 新聞"
+      },
+      {
         "title": "【關注花蓮】花蓮鐵道電影院「又要」消失嗎？ - vocus",
         "summary": "【關注花蓮】花蓮鐵道電影院「又要」消失嗎？    vocus",
         "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBIc3lILXN1LURhN2pfd3Q0NGl5MVNTT2RqY3MwNGJ6V0dKZTVuMlJYWUZjclRvT0U0bzNyT2k2YmVjelRJQWhKcExuS1NiZi1tbUZRVjM2TnVvSzlETkHSAWNBVV95cUxNR3RySXhqQlV0UGpKeXJIM2ZJNEQ3YlRJVS1RdmtzRF92T1BHNkVobVV1UnVFV3V5ZmI1ZWZtbmlLNnctTHdISFhKT0o5SzNyLW8xYkt5bDJfTVhRYmpoYVB0Y3M?oc=5",
@@ -4190,6 +4197,20 @@
         "title": "游淑貞拜會議員破冰 解花蓮府會心結 - udn",
         "summary": "請點選原文連結閱讀完整報導。",
         "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAyVFl5dTQxSU1xTm9iY04tT3JtVTROUnVVTl92UGR3Ylh3b0xNZzhCb0RqYTNOb29ScF9sMVVheUdCbTY2Nnd6eExGVVNMM3J5RE9wNFRn0gFWQVVfeXFMUDJUWXl1NDFJTXFOb2JjTi1Pcm1VNE5SdVVOX3ZQZHdiWHdvTE1nOEJvRGphM05vb1JwX2wxVWF5R0JtNjY2d3p4TEZVU0wzcnlET3A0VGc?oc=5",
+        "published": "2026-12-29",
+        "source": "Google 新聞"
+      },
+      {
+        "title": "花蓮2028怎麼布局？張峻被勸選立委 本人吐這句話 - 東森新聞",
+        "summary": "花蓮2028怎麼布局？張峻被勸選立委 本人吐這句話    東森新聞",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE01MDVFN083NWVQU3dmTDZTTHVraG9ZbUluWWFaajVfcXI4R3k3cnhSMTJDUHhWa2xWUWNLakZWRk9CSG96Q1d5c2dOQldpYzZEVDd3MEE5RQ?oc=5",
+        "published": "2026-12-29",
+        "source": "Google 新聞"
+      },
+      {
+        "title": "花蓮道安會報佈局明年目標 北濱外環道1/4封閉養護 拚行人事故降30% - 17news民生好報",
+        "summary": "花蓮道安會報佈局明年目標 北濱外環道1/4封閉養護 拚行人事故降30%    17news民生好報",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBENlhTOWU4cDNLUmxPdVBQVGV6RlNfMUhCNUw1dVlkSXMxTVc2REIzdzNQeHNDbm5LdWZsMURPeXBJTHdvWURicXVn?oc=5",
         "published": "2026-12-29",
         "source": "Google 新聞"
       },
@@ -4208,9 +4229,9 @@
         "source": "Google 新聞"
       },
       {
-        "title": "6棟15樓巨獸全夷平！花蓮「馥邑京華」每戶最高補助360萬 - Yahoo股市",
-        "summary": "6棟15樓巨獸全夷平！花蓮「馥邑京華」每戶最高補助360萬    Yahoo股市",
-        "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxNcHVPWGl3SmRtYjdGZDFmYzlmSGtjRnRiYXRhTkdtX0ZKekpCSDR4LUFZNlcxZ0ZsU0pXT0tZM2VrMzRLaW1vVW1za1ZnLWxaZkM2U3l0S3YzeDJMQTBCVElyMjNMVy1hbmdPd0tCU3JyY0NRNnB6Vlg3R1hJRDZORVBsU0FNRTd0MTdPOWp1OWVTb0FaM3p1V1djS0FxNkdMYnNCUDFXTzVWWUtvUjBtRmpUakVDcjIwcTVDQ2xDNHFYNkJWcENsYmZvaTBtSlBXOTVMV19MVDNUU1kzUk1RTllkb3NSeU1POG5ncnpCbjZzc280Y0ZabUhXZDgydE15Z3pVVUN6N0cxM3RlOXJGeW9DeUNIOHk5VVZSRFhqRHVWd0V2aGFGd1k5aU9iclJaeldKZXpzSWhjXzA4ZlFyem5aWUhXaDB3OHZDRnZNTTR1YVhvQXlr?oc=5",
+        "title": "6棟15樓巨獸全夷平！花蓮「馥邑京華」每戶最高補助360萬 - 自由時報",
+        "summary": "6棟15樓巨獸全夷平！花蓮「馥邑京華」每戶最高補助360萬    自由時報",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9vaEJVY1pJVWp2Z1ltdTA4eGhIUWNMMnJVVHQ5M29EYnhmTy1YT0JxLVRiVFhfa0haZThsMUdSRDBpbW9xd3BwQnJaZ1VPZ2dD?oc=5",
         "published": "2026-12-29",
         "source": "Google 新聞"
       },
@@ -4222,42 +4243,35 @@
         "source": "Google 新聞"
       },
       {
-        "title": "黑熊現身花蓮瓦拉米步道 監測相機拍下挖樹洞吃蜂蜜畫面|新創臺灣 - 僑新聞",
-        "summary": "黑熊現身花蓮瓦拉米步道 監測相機拍下挖樹洞吃蜂蜜畫面|新創臺灣    僑新聞",
-        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5MY3U1ZElJZnpwb1dDWTRhUUhuSGpWM1c1aHVvZUluVURCTVdnemJJekdMTTlLN3ltaHlFQnh1SDRLdkpYb2tDY1VuTQ?oc=5",
-        "published": "2026-12-29",
-        "source": "Google 新聞"
-      },
-      {
         "title": "花蓮縣府7主管履新 游淑貞推老幹新枝強化團隊 - 大紀元",
         "summary": "花蓮縣府7主管履新 游淑貞推老幹新枝強化團隊    大紀元",
         "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBDNEo5OFRZbnQ3MVlNdW1IcDRtMnZPVF9OWHpab2NHRXZiX2k4MGF2bGhyYmhBdXFfV054SU9yaGZFb2VjRWNCVEU2YWg2dFNRV1Ewc1hhR2RpbzZnNDZKTFV30gFnQVVfeXFMTV84cjBBaUVsSHZVYXJBUHdrMGJGbk9FeUprWWVRdVRkTW1tRExIcHRjY0RCTzlzRUJCb2hDbVlIQjZqTjNFenVobDVnbUt2NmtfVG9sLS1sV01aODY3b2RHSk5jR19uRQ?oc=5",
         "published": "2026-12-29",
         "source": "Google 新聞"
-      },
-      {
-        "title": "花蓮縣長選戰落敗…將戰2028立委？ 張峻「審慎評估」：未來不只是我個人選擇 - 鏡週刊Mirror Media",
-        "summary": "花蓮縣長選戰落敗…將戰2028立委？ 張峻「審慎評估」：未來不只是我個人選擇    鏡週刊Mirror Media",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50eGJfS3JvNmZET0RxcWJ0TUxuMDJ1Zk5sUHZDckhfa051cm1GNG04SkxkUnRnMDNxa3k2b3NGdlZlVzhUODNPUHJSa0owUi1kMUFwNUlEVEhMTm8?oc=5",
-        "published": "2026-12-29",
-        "source": "Google 新聞"
-      },
-      {
-        "title": "來花蓮以阿美族語電音告別2026年 迎接「洲至奢選」在台灣的第1道光 - 自由藝文網",
-        "summary": "來花蓮以阿美族語電音告別2026年 迎接「洲至奢選」在台灣的第1道光    自由藝文網",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ualFBQXJJUHlGVnVjR0VrelRYdkhCbnhVOFk2OUhaWHcwdHZFdk0zZGJxb0VoUHlMTVFrVXdwbWRBUTB2YWI4eFdBa2M3S1pQZ2R5WlRoMWZNRHo1XzNqeQ?oc=5",
-        "published": "2026-12-29",
-        "source": "Google 新聞"
-      },
-      {
-        "title": "強震震毀重建4年 花蓮崙天大橋恢復通行 - 原住民族文化事業基金會",
-        "summary": "強震震毀重建4年 花蓮崙天大橋恢復通行    原住民族文化事業基金會",
-        "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5UY0Jwd1lRZnc1cURUSHA5RlA5SkFmWGMtNlQtZUFXeTN4Z2haTEdUdkVPdVRURmFUQkNEcjh1bUJscjVFN3c?oc=5",
-        "published": "2026-12-29",
-        "source": "Google 新聞"
       }
     ],
     "health": [
+      {
+        "title": "輪狀病毒疫苗2027元旦納入公費2026年6月1日起出生幼兒可依資格免費接種- 生活新聞 - PChome Online 新聞",
+        "summary": "輪狀病毒疫苗2027元旦納入公費2026年6月1日起出生幼兒可依資格免費接種- 生活新聞    PChome Online 新聞",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ3hNRG82N1ExS0xPV1hvdUpVNGgyU3l6QWg0OGlJNkxWd1FhcU0zamd3Vk5jeTNDdnVjblFZbnRLY3ZGa2gzbElNb0xRemtvT1Uza0t6Y2d0Nmd6Tjg4dXAyeWRSNTk2Um5XcXZwRVVmX0lHaU9qRzk3M2tRZ3NxV1JpYzNCMXB5?oc=5",
+        "published": "2026-12-29",
+        "source": "Google 新聞"
+      },
+      {
+        "title": "65歲以上注意：1月5日起免費打加強型流感疫苗 - PeoPo 公民新聞",
+        "summary": "65歲以上注意：1月5日起免費打加強型流感疫苗    PeoPo 公民新聞",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9uMWlUVVk1MDlWNlliM253SW90OVd1MFo5dkRMOHlRTTZkX09YV1hiZ3RMWjJCdE5uR0hkNl84aUZ2cXB3dW5OaQ?oc=5",
+        "published": "2026-12-29",
+        "source": "Google 新聞"
+      },
+      {
+        "title": "🎙️冬季呼吸道疾病高發 疫苗該怎麼打？ - 世界新聞網",
+        "summary": "🎙️冬季呼吸道疾病高發 疫苗該怎麼打？    世界新聞網",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE90bDlPbURadGw2THhPSFM5UVhKb18tQzQ2RHF6RDJTS0lycU05TmdxdTlnNFRoTDRzYk00WGU0Z1lzbkFOc0QxbVJ6aDhGZkw2cFFiU01qRENVYmxKNUhyeHlmVG9OOGPSAWdBVV95cUxPdGw5T21EWnRsNkx4T0hTOVFYSm9fLUM0NkRxekQyU0tJcnFNOU5ncXU5ZzRUaEw0c2JNNFhlNGdZc25BTnNEMW1Semg4RmZMNnBRYlNNakRDVWJsSjVIcnh5ZlRvTjhj?oc=5",
+        "published": "2026-12-29",
+        "source": "Google 新聞"
+      },
       {
         "title": "本縣啟動駐地直昇機後送 安全執行轉送緊急醫療任務 - 澎湖e傳媒",
         "summary": "本縣啟動駐地直昇機後送 安全執行轉送緊急醫療任務    澎湖e傳媒",
@@ -4273,16 +4287,16 @@
         "source": "Google 新聞"
       },
       {
-        "title": "輪狀病毒疫苗2027元旦納入公費 2026年6月1日起出生幼兒可依資格免費接種 - PChome Online 新聞",
-        "summary": "輪狀病毒疫苗2027元旦納入公費 2026年6月1日起出生幼兒可依資格免費接種    PChome Online 新聞",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ3hNRG82N1ExS0xPV1hvdUpVNGgyU3l6QWg0OGlJNkxWd1FhcU0zamd3Vk5jeTNDdnVjblFZbnRLY3ZGa2gzbElNb0xRemtvT1Uza0t6Y2d0Nmd6Tjg4dXAyeWRSNTk2Um5XcXZwRVVmX0lHaU9qRzk3M2tRZ3NxV1JpYzNCMXB5?oc=5",
+        "title": "流感疫苗擴大接種！全國65歲以上長者免費打 - Yahoo新聞",
+        "summary": "流感疫苗擴大接種！全國65歲以上長者免費打    Yahoo新聞",
+        "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQdklTNkpDNHBybFBHOFJaMlBfSUtEdGdxNHlPTjR0NVd3TnZjYTBFcVl5ZzRRLTRaWVAzeHFxQnlKdjJUbS1vMWVfRTBJTHdwS2tRSU5LNzlsR3RXenNKX0JZOURBVFBqbjlwcjR1YktfREN4MFlvajZzQ0duVlVzUTBHSll5UWl5dThXWkZnbV9vcEl5TkZ0UXpLVjJfS2VNYUI3YlV0MVhabDdudXZPMGNtMGk0WFUwVC00UUZuNVlOZXI4N3J0d1FmSlZEVmUyM3VNVUpMWmlnM1R5ZzF4V2didmlLM2lrZlM2VDl1SV9aLVRVc2dxVUdPLTAzZHpOMnNDU0ZaaVl4dVV3ZjFrX0VyY0RYTzZJU05YQlp1UHVGWnd1TWlETjRENlZVUlU?oc=5",
         "published": "2026-12-29",
         "source": "Google 新聞"
       },
       {
-        "title": "提升保護力！116年1月5日起公費加強型流感疫苗擴大開放65歲以上長者接種 - 台灣好報",
-        "summary": "提升保護力！116年1月5日起公費加強型流感疫苗擴大開放65歲以上長者接種    台灣好報",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ST0g1RThSdE02MzVjZlh2YmNxMXJSVWRxT1NKaGZ5RWZuRFVuNFY1WndDcGhYZ3NpeDd1LWlyVG1CWVNYanhHYm9NQjZDVUVyeEZJ?oc=5",
+        "title": "聯醫小兒科籲留意重症警訊 116年起輪狀病毒疫苗納入公費　家長把握適齡接種時程 - 今傳媒 JNEWS",
+        "summary": "聯醫小兒科籲留意重症警訊 116年起輪狀病毒疫苗納入公費　家長把握適齡接種時程    今傳媒 JNEWS",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5tR0hCMHYzbmExSUxabHV0NUxUczdlc2ZQODBkSmlMZk44X21yblQ2eXRMMTR0NC00dXBoSmhsZWItdUMzX1dFc0xLUmkxLTBOc3fSAVJBVV95cUxObUdIQjB2M25hMUlMWmx1dDVMVHM3ZXNmUDgwZEppTGZOOF9tcm5UNnl0TDE0dDQtNHVwaEpobGViLXVDM19XRXNMS1JpMS0wTnN3?oc=5",
         "published": "2026-12-29",
         "source": "Google 新聞"
       },
@@ -4348,30 +4362,30 @@
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBWV2FTeHQ0VDh1Ql9SbzdsX3BpSnZlMVZsNnRRYk5tN2xiY3VHNmR2RzhGNGYzalFxZDVidFlaSDI3VVgtTFltQzVVVlczTkczUTQ4M2VCVW0?oc=5",
         "published": "2026-12-29",
         "source": "Google 新聞"
-      },
-      {
-        "title": "1月5日起長者免費打加強型流感疫苗 疾管署長羅一鈞：現省2千元 - UDN",
-        "summary": "1月5日起長者免費打加強型流感疫苗 疾管署長羅一鈞：現省2千元    UDN",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Ic2NWM2tEN3lJWU5zQ1NDcExZeHJpbEVMem9YS20zamZIUldyUmdEOHhNcF8tYzBLZVJIMzB0QTlTYWNKbXY1dncxYklZam9J0gFWQVVfeXFMTnRVeVAzMmtZR3U4ZjF0OEZSUXpQcDFxMXpXU3pSWlNpaGZuMURPaDVNV0F6blEyLXdQWFQwdTdLWF9LTEROandDV1dxdlhaY0hJUkhwZlE?oc=5",
-        "published": "2026-12-29",
-        "source": "Google 新聞"
-      },
-      {
-        "title": "公費加強型流感疫苗1/5上路 65歲以上長者適用 - Yahoo新聞",
-        "summary": "公費加強型流感疫苗1/5上路 65歲以上長者適用    Yahoo新聞",
-        "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOVGZoOXFfSmM3Tk1ERDNoQi13RGpCY3B0eklLMHVSOXo4UGtycHhwQmRIRnJDZHN3bmtiS2RYTDB5X21nbVdBNjhhVGdkTmd2NTlkSGl5aThoSVdGa2ZrRmZ3TjJvTzQ1aElaWWZ5VU40ci15WE1qa2dCd1M2OFo3VjBhbk5uNW8tTi1TRHpBSnNmRUd5d3ltX1FIc1BvS1p6QS1IcTdFSmppTTJhcDFqdnlCaHdwTjluT3p3ZC1RdVpPZ2RFYXA3bFNqZUxoeHlxbk1nYm93eUI1M0NLbEhJWndXNWlQZjY5b3ljcVYtZi02dkZZMTIzQWlQRHVqdjl2YXFrcmpXNjBQMGtFRzE1U1lVWmd3OXUtemdaeU05TmpJSGtFTjBqVk5JeS1mMW1Qck5z?oc=5",
-        "published": "2026-12-29",
-        "source": "Google 新聞"
-      },
-      {
-        "title": "65歲以上未打流感疫苗注意！1/5起可打公費加強型疫苗 - 中天新聞網",
-        "summary": "65歲以上未打流感疫苗注意！1/5起可打公費加強型疫苗    中天新聞網",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1UV2xtZkxxUTNMR3RLbjQ0TmVMYTRQOTBJY3puOTNGZlFWU3UxM2d6X2ZicThWczdldXhGZkZOeGJJSXRiVWZBQ2F4UmFhbkNWVlhJ?oc=5",
-        "published": "2026-12-29",
-        "source": "Google 新聞"
       }
     ],
     "knowledge": [
+      {
+        "title": "聯合國秘書長批評動武違反憲章 多國質疑美空襲古巴正當性",
+        "summary": "聯合國安理會在29日召開的緊急會議上，秘書長古提瑞斯（António Guterres）跟五常中的四國都齊聲質疑，美國對古巴進行軍事打擊的合法性。儘管川普政府聲稱古巴有迫切威脅，但在最新衛星照中卻不見蹤影，讓華府的動武的正當性面臨嚴峻考驗。",
+        "url": "https://news.pts.org.tw/article/842266",
+        "published": "2026-12-30",
+        "source": "公視新聞"
+      },
+      {
+        "title": "國際太空站更換冷卻泵　2太空人成功完成任務[影]",
+        "summary": "（中央社華盛頓29日綜合外電報導）美國國家航空暨太空總署（NASA）表示，兩名執行太空漫步的太空人今天成功完成國際太空站（International Space Station）新冷卻泵的安裝作業。",
+        "url": "https://www.cna.com.tw/news/ait/202612300009.aspx",
+        "published": "2026-12-30",
+        "source": "中央社・科技"
+      },
+      {
+        "title": "SpaceX申請美國核准　部署605枚月球通訊衛星",
+        "summary": "（中央社華盛頓29日綜合外電報導）太空探索科技公司（SpaceX）表示，正尋求美國批准部署605枚衛星，以傳遞往返月球的通訊訊號。目前美國與中國都在推動人類重返月球。",
+        "url": "https://www.cna.com.tw/news/ait/202612300008.aspx",
+        "published": "2026-12-30",
+        "source": "中央社・科技"
+      },
       {
         "title": "美空襲古巴船廠稱防無人機威脅 外媒：川普政府促政權更迭",
         "summary": "川普政府以古巴發展無人機與飛彈，可能威脅美國本土為由，對哈瓦那的海軍造船廠等設施進行有限度的空襲。部分國際媒體認為，這是川普政府對古巴施壓，試圖促成古巴政權更迭的手段，但有學者指出萬一這招不靈，川普政府沒有備案計畫。至於川普政府繪聲繪影的古巴無人機戰力，包括路透社、美聯社與英國BBC都引述專家的說法，認為美方說法是誇大其辭。",
@@ -4440,27 +4454,6 @@
         "summary": "（中央社華盛頓24日綜合外電報導）國際太空站（International Space Station）兩名太空人今天在平安夜進行6個多小時的太空漫步，開始更換這座軌道實驗室故障的冷卻泵。",
         "url": "https://www.cna.com.tw/news/ait/202612250023.aspx",
         "published": "2026-12-25",
-        "source": "中央社・科技"
-      },
-      {
-        "title": "參考1981年紀錄救援　NASA成功修復旅行家1號恢復傳資料",
-        "summary": "（中央社2華盛頓23日綜合外電報導）美國國家航空暨太空總署（NASA）旅行家1號（Voyager 1）是目前距離地球最遙遠的太空船，在停止傳回科學資料逾1個月後，如今已恢復傳輸。",
-        "url": "https://www.cna.com.tw/news/ait/202612240116.aspx",
-        "published": "2026-12-24",
-        "source": "中央社・科技"
-      },
-      {
-        "title": "NASA「好奇號」寫下火星探測新紀錄　自拍照見證里程碑",
-        "summary": "（中央社華盛頓23日綜合外電報導）美國國家航空暨太空總署（NASA）火星探測車「好奇號」（Curiosity）今天打破火星地表任務運作時間最長紀錄，為了紀念這項里程碑，它特地自拍了一張照片。",
-        "url": "https://www.cna.com.tw/news/ait/202612240033.aspx",
-        "published": "2026-12-24",
-        "source": "中央社・科技"
-      },
-      {
-        "title": "馬斯克打造光明之路　「盲視」首植人體只待核准",
-        "summary": "（中央社舊金山23日綜合外電報導）億萬富豪馬斯克不僅有火星夢，同時也為視障者打造光明之路。他的腦機介面公司準備首度將實驗裝置「盲視」（Blindsight）植入人體，未來希望能讓完全失明的人恢復視力。",
-        "url": "https://www.cna.com.tw/news/ait/202612240008.aspx",
-        "published": "2026-12-24",
         "source": "中央社・科技"
       }
     ]
